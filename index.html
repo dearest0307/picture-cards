@@ -31,6 +31,7 @@ small{display:block;font-size:max(14px,.75em);line-height:1.4;opacity:.75}
 .card .pic{border:0;border-radius:0;padding:0;background:none;display:block;width:100%}
 .pic svg{display:block;width:100%}
 .card p{margin:0;padding:8px 14px 14px;flex:1;font-size:18px;font-weight:700;line-height:1.4;text-align:center;text-wrap:balance}.card small{font-weight:500}
+.wide{grid-column:span 2}.wide svg{max-height:62vw}.card p{background:#ededed;padding:10px 12px;font-size:20px;display:grid;align-content:center}
 .n{position:absolute;left:10px;top:10px;width:28px;height:28px;border-radius:50%;background:#e3e3e3;color:#1b1b1b;display:grid;place-items:center;font-weight:800;font-size:15px;line-height:1}
 /* everything pressed often sits at the bottom, within reach of the thumb */
 #dock{position:sticky;bottom:0;z-index:2;background:var(--bg);border-top:1px solid var(--line);padding:10px 12px calc(10px + var(--safe))}
@@ -481,7 +482,7 @@ self.WORDS=`
 雞蛋,蛋|telur,telor,telur ayam|🥚|顆
 蛋白|putih telur|🥚|份
 荷包蛋,煎蛋|telur ceplok,telur mata sapi|🍳|顆
-米,白米,生米|beras|🌾|包
+米,白米,生米|beras|🌾 🍚|包
 白飯,飯,米飯|nasi,nasi putih|🍚|碗
 稀飯,粥|bubur|🥣|碗
 麵,麵條|mi,mie,bakmi|🍜|碗
@@ -502,7 +503,7 @@ self.WORDS=`
 馬鈴薯|kentang|🥔|顆
 地瓜,番薯|ubi,ubi jalar|🍠|顆
 紅蘿蔔,胡蘿蔔|wortel|🥕|根
-白蘿蔔,蘿蔔|lobak|🥕|根
+白蘿蔔,蘿蔔|lobak|🥕 ⚪|根
 玉米|jagung|🌽|根
 茄子|terong,terung|🍆|條
 小黃瓜,黃瓜|timun,ketimun,mentimun|🥒|條
@@ -511,10 +512,10 @@ self.WORDS=`
 洋蔥|bawang bombai,bawang bombay|🧅|顆
 蔥,青蔥|daun bawang|🌱|把
 大蒜,蒜頭|bawang putih|🧄|顆
-紅蔥頭|bawang merah|🧅|顆
+紅蔥頭|bawang merah|🧅 🔴|顆
 薑|jahe|🫚|塊
 辣椒|cabai,cabe,lombok|🌶️|根
-豆腐|tahu|⬜|塊
+豆腐|tahu|⬜ 🫘|塊
 豆子|kacang|🫘|包
 花生|kacang tanah|🥜|包
 水果|buah,buah buahan,buah-buahan|🍎🍌🍇|顆
@@ -523,7 +524,7 @@ self.WORDS=`
 橘子,柳丁,柳橙|jeruk|🍊|顆
 葡萄|anggur|🍇|串
 西瓜|semangka|🍉|顆
-木瓜|pepaya|🍈|顆
+木瓜|pepaya|🍈 🟠|顆
 芒果|mangga|🥭|顆
 鳳梨|nanas|🍍|顆
 芭樂|jambu,jambu biji|🍐|顆
@@ -543,14 +544,14 @@ self.WORDS=`
 骨頭|tulang|🦴|根
 糖|gula,gula pasir|🍬|包
 鹽,鹽巴|garam|🧂|包
-油,沙拉油,食用油|minyak,minyak goreng|🫗|瓶
-醬油|kecap,kecap asin|🍶|瓶
-醋|cuka|🍶|瓶
-胡椒|merica,lada|🧂|瓶
+油,沙拉油,食用油|minyak,minyak goreng|🫗 🍳|瓶
+醬油|kecap,kecap asin|🍶 ⚫|瓶
+醋|cuka|🍶 🍋|瓶
+胡椒|merica,lada|🧂 ⚫|瓶
 醬,醬料|saus,sambal|🥫|瓶
 奶油|mentega|🧈|塊
 起司|keju|🧀|片
-麵粉|tepung,tepung terigu|🌾|包
+麵粉|tepung,tepung terigu|🌾 🍞|包
 蛋糕|kue,kue tart|🍰|塊
 餅乾|biskuit|🍪|包
 零食,點心|camilan,cemilan,jajanan|🍪🍬|包
@@ -565,8 +566,8 @@ self.WORDS=`
 茶|teh|🍵|杯
 咖啡|kopi|☕|杯
 牛奶,鮮奶|susu|🥛|杯
-奶粉|susu bubuk|🥛|罐
-豆漿|susu kedelai|🥛|杯
+奶粉|susu bubuk|🥛 🥄|罐
+豆漿|susu kedelai|🥛 🫘|杯
 果汁|jus,jus buah|🧃|杯
 飲料|minuman|🥤|杯
 珍珠奶茶|teh susu boba,boba|🧋|杯
@@ -629,7 +630,7 @@ self.WORDS=`
 椰子水|air kelapa|🥥 💧|杯
 天貝|tempe|🟫|塊
 沙嗲|sate|🍢|串
-貢丸,丸子|bakso|🍡|顆
+貢丸,丸子|bakso|🍡 🥩|顆
 酵母|ragi|🫧|包
 味精|micin,vetsin|🧂|包
 奶|susu bayi|🍼|瓶
@@ -658,7 +659,7 @@ self.WORDS=`
 刀,菜刀,刀子|pisau|🔪|把
 瓶子|botol|🍾|個
 蓋子|tutup|🫙|個
-瓦斯|gas,elpiji|🔥|桶
+瓦斯|gas,elpiji|🔥 🛢️|桶
 瓦斯爐,爐子|kompor|🔥 🍳|個
 火|api|🔥|把
 冰箱|kulkas,lemari es|🧊 🚪|台
@@ -694,7 +695,7 @@ self.WORDS=`
 洗衣精,洗衣粉|deterjen,sabun cuci|🧴 👕|瓶
 漂白水|pemutih|🧴 ⚠️|瓶
 衣服|baju,pakaian|👕|件
-髒衣服|baju kotor,cucian,cucian kotor|👕 💩|件
+髒衣服|baju kotor,cucian,cucian kotor|👕 🟤|件
 褲子|celana|👖|件
 內褲|celana dalam|🩲|件
 內衣|pakaian dalam,bh|👙|件
@@ -707,15 +708,15 @@ self.WORDS=`
 口罩|masker|😷|個
 手套|sarung tangan|🧤|雙
 毛巾|handuk|🧖|條
-床單|seprai,sprei|🛏️|條
-棉被,被子|selimut|🛏️|條
+床單|seprai,sprei|🛏️ ⬜|條
+棉被,被子|selimut|🛌|條
 枕頭|bantal|🛏️ ☁️|個
 洗衣機|mesin cuci|🌀 👕|台
 烘衣機|pengering baju,mesin pengering|♨️ 👕|台
 熨斗|setrika,setrikaan|♨️ 👔|個
 衣架|gantungan baju,hanger|🪝 👕|個
 衣櫃,櫃子|lemari|🚪 👕|個
-灰塵|debu|💨|層
+灰塵|debu|🧹 💨|層
 刷子|sikat|🪥|支
 畚箕|pengki,serokan|🧹 📥|個
 垃圾袋|kantong sampah,plastik sampah|🗑️ 🛍️|個
@@ -738,7 +739,7 @@ T恤,t恤|kaos|👕|件
 #n 家裡
 家,家裡,房子|rumah|🏠|間
 房間|kamar|🛏️ 🚪|間
-客廳|ruang tamu|🛋️|間
+客廳|ruang tamu|🛋️ 📺|間
 浴室|kamar mandi|🛁|間
 廁所,洗手間,馬桶|toilet,wc|🚽|間
 陽台|balkon|🏠 🪴|個
@@ -755,7 +756,7 @@ T恤,t恤|kaos|👕|件
 椅子|kursi,bangku|🪑|張
 沙發|sofa|🛋️|張
 電視|tv,televisi|📺|台
-遙控器|remote,remot|🎛️|個
+遙控器|remote,remot|📺 🔘|個
 冷氣|ac|❄️ 🌬️|台
 電風扇,電扇|kipas,kipas angin|🌀 🌬️|台
 燈,電燈|lampu|💡|盞
@@ -893,7 +894,7 @@ T恤,t恤|kaos|👕|件
 紅包,獎金|bonus,angpao|🧧|個
 收據,發票|struk,nota,kuitansi|🧾|張
 合約|kontrak|📄 ✍️|份
-仲介|agen,agensi|🧑‍💼|位
+仲介|agen,agensi|🧑‍💼 🤝|位
 臉書|facebook,fb|📱 👥|個
 訊息,簡訊|pesan,sms|💬|則
 影片|video|▶️ 📱|部
@@ -949,7 +950,7 @@ X光,x光|rontgen|🩻|張
 尿管,尿袋|kateter,kantong urin|💧 🛍️|條
 痰|dahak|😷 💧|口
 糖尿病|diabetes,kencing manis|🍬 🩸|種
-高血壓|darah tinggi,hipertensi|🩸 ⬆️|種
+高血壓|darah tinggi,hipertensi|🩸 📈|種
 癌症|kanker|🏥 🦠|種
 中風|stroke|🧠 ⚡|次
 病毒|virus|🦠|種
@@ -995,8 +996,8 @@ X光,x光|rontgen|🩻|張
 路,馬路|jalan,jalan raya|🛣️|條
 台灣|taiwan|🇹🇼|個
 印尼|indonesia|🇮🇩|個
-外面|luar,di luar|🌳|個
-裡面|dalam,di dalam|📥|個
+外面|luar,di luar|🚪 🌳|個
+裡面|dalam,di dalam|📦 👇|個
 左邊|kiri,sebelah kiri|⬅️|邊
 右邊|kanan,sebelah kanan|➡️|邊
 前面|depan,di depan|⬆️|邊
@@ -1065,8 +1066,8 @@ X光,x光|rontgen|🩻|張
 肩膀|bahu,pundak|💪|個
 手臂|lengan|💪|隻
 背|punggung|🧍 ⬅️|個
-腰|pinggang|🧍|個
-屁股|pantat,bokong|🍑|個
+腰|pinggang|🧍 ↔️|個
+屁股|pantat,bokong|🧍 🍑|個
 胸口,胸部|dada|🫁|個
 舌頭|lidah|👅|條
 大腦,腦|otak|🧠|個
@@ -1153,38 +1154,38 @@ X光,x光|rontgen|🩻|張
 洗頭|keramas,cuci rambut|🧴 💇
 刷牙|gosok gigi,sikat gigi,menyikat gigi|🪥 🦷
 晾衣服,曬衣服|jemur baju,menjemur baju,jemur pakaian|👕 ☀️
-曬,晾|jemur,menjemur|☀️|+
+曬,晾|jemur,menjemur|👕 ☀️|+
 收衣服|angkat jemuran|👕 🧺
-摺衣服,折衣服|lipat baju,melipat baju|👕 📚
-摺,折|lipat,melipat|📚|+
+摺衣服,折衣服|lipat baju,melipat baju|👕 ↪️
+摺,折|lipat,melipat|👕 ↪️|+
 燙衣服|setrika baju,menyetrika,menyetrika baju|👔 ♨️
 打掃,清潔|bersih-bersih,bersih bersih,beres-beres,membersihkan,bersihkan|@hold/smile/🧹|+
 掃地,掃|menyapu,nyapu,sapu lantai,menyapu lantai|@hold/smile/🧹|+
 拖地,拖|mengepel,ngepel,pel lantai,mengepel lantai|@hold/smile/🪣|+
 擦|lap meja,mengelap,usap|@hold/smile/🧽|+
-整理,收拾|rapikan,merapikan,bereskan,membereskan|📦|+
+整理,收拾|rapikan,merapikan,bereskan,membereskan|📦 ✨|+
 丟,丟掉,倒|buang,membuang,buangkan,dibuang|@walk/smile/🗑️|+
 倒垃圾,丟垃圾|buang sampah,membuang sampah|@hold/smile/🗑️
 買|beli,membeli,belikan,dibeli|@carry/smile/🛒|+
 買菜|belanja,berbelanja,beli sayur|@carry/smile/🛒 🥬
-賣|jual,menjual|🏷️|+
+賣|jual,menjual|🏷️ 💵|+
 付錢,付,繳費|bayar,membayar|@give/smile/💵
 拿,帶|ambil,mengambil,ambilkan,bawa,membawa,bawakan|@hold/smile/🤲|+
-給|kasih,beri,memberi,berikan,memberikan,kasihkan|@give/smile/🎁|+
+給|kasih,beri,memberi,berikan,memberikan,kasihkan|@give/smile/📦|+
 放|taruh,menaruh,letakkan,simpan,menyimpan|📥|+
 找|cari,mencari,carikan|🔍|+
 用,使用|pakai,memakai,gunakan,menggunakan|@point/smile|+
-借|pinjam,meminjam|@give/smile/🎁|+
-還|kembalikan,mengembalikan|↩️|+
-開,打開|buka,membuka,bukakan|🔓|+
+借|pinjam,meminjam|@give/smile/📦 🔁|+
+還|kembalikan,mengembalikan|📦 ↩️|+
+開,打開|buka,membuka,bukakan|👐|+
 開燈|nyalakan lampu,hidupkan lampu|💡
 關燈|matikan lampu|!💡
 開冷氣|nyalakan ac,hidupkan ac|❄️ 🌬️
 關冷氣|matikan ac|!❄️
 打開電器|nyalakan,menyalakan,hidupkan|🟢|+
-關,關掉,關上|tutup,menutup,matikan,mematikan|🔒|+
-關門|tutup pintu|🚪 🔒
-開門|buka pintu|🚪 🔓
+關,關掉,關上|tutup,menutup,matikan,mematikan|🛑|+
+關門|tutup pintu|🚪 🛑
+開門|buka pintu|🚪 👐
 關瓦斯|matikan kompor,tutup gas|!🔥
 修,修理|perbaiki,memperbaiki,betulkan|🔧|+
 換|ganti,mengganti,gantikan,tukar|🔄|+
@@ -1203,7 +1204,7 @@ X光,x光|rontgen|🩻|張
 走,走路|jalan kaki,berjalan|@walk/smile
 散步|jalan-jalan,jalan jalan|@walk/smile 🌳
 跑|lari,berlari|@run/smile
-運動,復健|olahraga,berolahraga,terapi,fisioterapi|🏃
+運動,復健|olahraga,berolahraga,terapi,fisioterapi|🤸
 跌倒,摔倒,滑倒|jatuh,terjatuh,terpeleset|@fall/pain
 去|pergi,pergi ke|@walk/smile ➡️|+
 來|datang|@walk/smile 📍
@@ -1213,14 +1214,14 @@ X光,x光|rontgen|🩻|張
 出門,出去|keluar|@walk/smile 🚪
 進來,進去|masuk|🚪 ⬅️
 等,等待,等一下,等等|tunggu,menunggu,sebentar,tunggu sebentar|⏳|+
-接|jemput,menjemput|🚗|+
-送|antar,mengantar,antarkan|🚗|+
+接|jemput,menjemput|🚗 🙋|+
+送|antar,mengantar,antarkan|🚗 👋|+
 搭,坐車|naik|🚌|+
 陪|temani,menemani|🧑‍🤝‍🧑|+
 照顧|jaga,menjaga,merawat,rawat|@give/smile/❤️|+
 抱|gendong,menggendong,peluk|🤗|+
-扶|papah,memapah,bantu berdiri|🧑‍🤝‍🧑|+
-推|dorong,mendorong|👉|+
+扶|papah,memapah,bantu berdiri|🧓 🤝|+
+推|dorong,mendorong|✋ ➡️|+
 幫忙,幫|bantu,membantu,tolong saya|🤝|+
 按摩|pijat,memijat,urut|💆|+
 看|lihat,melihat,nonton,menonton,liat|👀|+
@@ -1243,7 +1244,7 @@ X光,x光|rontgen|🩻|張
 玩|main,bermain|🧸|+
 哭|menangis,nangis|😭
 笑|tertawa,ketawa,senyum|😄
-祈禱,禱告,禮拜|sholat,salat,shalat,berdoa,ibadah|🧎 🕌
+祈禱,禱告,禮拜|sholat,salat,shalat,berdoa,ibadah|🤲 🕌
 齋戒,禁食|puasa,berpuasa|!🍽️
 寄錢,匯錢|kirim uang,transfer uang,mengirim uang|💵 🇮🇩
 寄|kirim,mengirim|📮|+
@@ -1255,7 +1256,7 @@ X光,x光|rontgen|🩻|張
 大便了,上大號|buang air besar|🚽 💩
 抽菸,抽煙|merokok|🚬
 喜歡|suka|❤️|+
-知道|tahu,tau|💡|+
+知道|tahu,tau|🧠 💡|+
 忘記,忘了|lupa|🤔 ❓|+
 記得|ingat|🧠 ✅|+
 小心,注意|hati-hati,hati hati,awas|⚠️
@@ -1304,7 +1305,7 @@ X光,x光|rontgen|🩻|張
 愛|cinta,sayang,mencintai|❤️|+
 見面,見|bertemu,ketemu|🧑‍🤝‍🧑|+
 參加|ikut,mengikuti|🙋|+
-收|terima,menerima|📥|+
+收|terima,menerima|📥 🤲|+
 鎖門,鎖|kunci pintu,mengunci|🔒|+
 充電|mengecas,ngecas,isi daya|🔌 📱
 充電話費,儲值|isi pulsa,beli pulsa|📱 💵
@@ -1340,7 +1341,7 @@ X光,x光|rontgen|🩻|張
 吹頭髮|keringkan rambut|💇 💨
 鋪床|rapikan tempat tidur|🛏️ ✨
 消毒|sterilkan,disinfeksi|🧴 🦠|+
-漏掉|terlewat|❗
+漏掉|terlewat|📋 ❗
 碰,摸|sentuh,menyentuh,pegang,memegang|👆|+
 踩|injak,menginjak|🦶 ⬇️|+
 咬|gigit,menggigit,digigit|🦷|+
@@ -1364,14 +1365,14 @@ X光,x光|rontgen|🩻|張
 戴|pakai di badan|🙂|+
 唸|bacakan,membacakan|📖 🗣️|+
 叫|panggil,memanggil|📣|+
-動|gerakkan,menggerakkan|✋|+
+動|gerakkan,menggerakkan|👋|+
 曬太陽|berjemur|☀️ 🧍
 坐起來|duduk tegak|@sit/smile
 走開|minggir|🚶 ➡️
 打|pukul keras,memukul|👊|+
 罵|memarahi,dimarahi|😠 🗯️|+
 打破,弄破|memecahkan,pecahkan|💥|+
-弄髒|mengotori|💩|+
+弄髒|mengotori|✋ 🟤|+
 沖,沖水|siram toilet,flush,siram|🚽 💦|+
 泡,泡水|rendam,merendam|🪣 💧|+
 擰乾,脫水|peras,memeras|💧 ⬇️|+
@@ -1380,10 +1381,10 @@ X光,x光|rontgen|🩻|張
 裝|isi,mengisi|📥|+
 倒掉|tuang habis|🗑️ 💧|+
 撿,撿起來|pungut,memungut|👇 🤲|+
-折起來|dilipat|📚|+
+折起來|dilipat|👕 ↪️|+
 綁|ikat dengan tali,mengikat|🪢|+
 剪|gunting rapi,menggunting|✂️|+
-貼|tempel,menempel|🩹|+
+貼|tempel,menempel|📄 🩹|+
 畫,畫圖|gambar,menggambar|🖍️|+
 寫功課|kerjakan pr|📝
 牽|gandeng,menggandeng|🤝|+
@@ -1459,47 +1460,47 @@ X光,x光|rontgen|🩻|張
 壞了,壞掉,壞掉了,壞|rusak,tidak jalan|⚠️ 🔧
 破了,破掉,破|pecah,sobek,robek|💥
 不見了,弄丟了,遺失|hilang|🔍 ❓
-臭掉,酸掉,過期|basi,busuk,kedaluwarsa,kadaluarsa|🤢
+臭掉,酸掉,過期|basi,busuk,kedaluwarsa,kadaluarsa|🍚 🤢
 漏水|bocor|💧 ⬇️
 停電|mati lampu,listrik mati|!💡
 燒焦|gosong,hangus|🔥 ⚫
-髒,髒了|kotor|💩
+髒,髒了|kotor|🟤 🪰
 乾淨|bersih|✨
 濕,濕了|basah|💦
-乾,乾了|kering|☀️
+乾,乾了|kering|💧 ❌
 臭|bau|👃 🤢
 香|harum,wangi|👃 🌸
 好吃,好喝|enak,lezat|😋
-難吃|tidak enak|🤢
+難吃|tidak enak|👅 🤢
 辣|pedas|🌶️
 甜|manis|🍬
 鹹|asin|🧂
 酸|asam,kecut|🍋
 苦|pahit|😖
-油膩|berminyak|🫗
+油膩|berminyak|🍟 💧
 熱,燙|panas,kepanasan|🔥
 冷,冰的|dingin,kedinginan|🥶
 溫,溫的|hangat|♨️
 熟,熟了|matang|🍳 ✅
-生的|mentah|🥩
+生的|mentah|🥩 🩸
 軟|lembut,empuk,lunak|☁️
 硬|keras|🪨
 貴|mahal|💰💰
 便宜|murah|🪙
-快|cepat,buru-buru,buru buru|💨
+快|cepat,buru-buru,buru buru|🐇 💨
 慢,慢慢|pelan,pelan-pelan,lambat|🐢
 重|berat|🏋️
 輕|ringan|🪶
 多,很多|banyak|MANY
 少,一點點,一點|sedikit|🤏
 夠,夠了|cukup|👌
-滿,滿了|penuh|🈵
+滿,滿了|penuh|🪣 💯
 空,空的|kosong|🫙
 危險|bahaya,berbahaya|⚠️
 重要|penting|❗
 不好|buruk,jelek|👎
 好,好的|baik,bagus,oke,ok|👍
-漂亮|cantik,indah|🌸
+漂亮|cantik,indah|✨ 🌸
 吵|berisik,ribut|🔊
 下雨,下雨了|hujan turun,sedang hujan|🌧️
 大|besar|BIG|^
@@ -1540,12 +1541,12 @@ X光,x光|rontgen|🩻|張
 新鮮|segar|🥬 ✨
 高|tinggi|⬆️
 低|rendah|⬇️
-深|dalam sekali|🌊
+深|dalam sekali|🌊 ⬇️
 遠|jauh|📍 ↔️
 近|dekat|📍 🤏
 胖|gemuk|🧑 ⬆️
 瘦|kurus|🧑 ⬇️
-年輕|muda|🧒
+年輕|muda|🧒 ✨
 老|tua|🧓
 粉紅色|merah muda,pink|🩷|^
 橘色,橙色|oranye,jingga|🟠|^
@@ -1553,11 +1554,11 @@ X光,x光|rontgen|🩻|張
 咖啡色,棕色|cokelat tua,coklat tua|🟤|^
 灰色|abu-abu,abu abu|🩶|^
 好看|bagus dilihat|🌸
-方便|praktis,mudah,gampang|👌
+方便|praktis,mudah,gampang|👌 ⚡
 難,困難|susah,sulit|😣
 簡單|sederhana|👌
 奇怪|aneh|🤨
-正常|normal|👌
+正常|normal|👌 ✅
 嚴重|parah|❗
 滑,很滑|licin|🧍 💦
 亮|terang|💡
@@ -1617,12 +1618,12 @@ X光,x光|rontgen|🩻|張
 星期五,禮拜五,週五|jumat,hari jumat,jum'at|W5
 星期六,禮拜六,週六|sabtu,hari sabtu|W6
 星期天,星期日,禮拜天,禮拜日,週日|minggu,hari minggu|W0
-這個星期,這星期,這禮拜|minggu ini|📅
+這個星期,這星期,這禮拜|minggu ini|📅 👇
 下個星期,下星期,下禮拜|minggu depan|📅 ➡️
 上個星期,上星期|minggu lalu|📅 ⬅️
-這個月|bulan ini|📅
-下個月|bulan depan|📅 ➡️
-上個月|bulan lalu|📅 ⬅️
+這個月|bulan ini|🗓️ 👇
+下個月|bulan depan|🗓️ ➡️
+上個月|bulan lalu|🗓️ ⬅️
 飯前|sebelum makan|🍚 ⬅️
 飯後|sesudah makan,setelah makan|🍚 ➡️
 睡前|sebelum tidur|🛏️ ⬅️
@@ -1633,9 +1634,9 @@ X光,x光|rontgen|🩻|張
 夏天|musim panas|☀️ 🏖️
 秋天|musim gugur|🍂
 冬天|musim dingin,musim salju|❄️ 🧣
-今年|tahun ini|📅
-明年|tahun depan|📅 ➡️
-去年|tahun lalu|📅 ⬅️
+今年|tahun ini|📆 👇
+明年|tahun depan|📆 ➡️
+去年|tahun lalu|📆 ⬅️
 週末|akhir pekan,akhir minggu|📅 🏖️
 平日|hari kerja|📅 💼
 假日|hari libur|📅 🏖️
@@ -1744,37 +1745,41 @@ function cut(text){const N=text.length,seg=new Int32Array(N+1).fill(-1),edge=new
  // one stray unknown character next to a one-character noun or adjective is most likely one word we do not know
  out.map((t,i)=>t.k==='?'&&t.s.length===1&&!/[a-z]/i.test(t.s)?i:-1).filter(i=>i>=0).forEach(i=>{for(const q of[out[i-1],out[i+1]])if(q&&/^[na]$/.test(q.k)&&q.s.length===1)q.k='?'});
  return out.reduce((r,t)=>{const l=r.at(-1);if(t.k==='?'&&l?.k==='?'&&l.b===t.a&&!/[a-z]/i.test(t.s)){l.b=t.b;l.s+=t.s}else r.push(t);return r},[])}
+/* ---------- the Indonesian word written with each picture ---------- */
+// the first form in the list is for looking up; where it reads oddly on its own, this is what gets written
+const LAB={生病:'sakit',下雨:'hujan',打:'pukul',白天:'siang hari',深:'dalam',拍照:'foto',打電話:'menelepon',刷:'sikat',月亮:'bulan',以前:'dulu',旅行:'jalan-jalan jauh',戴:'pakai',好看:'bagus',辛苦:'capek kerja',咖啡色:'cokelat',星期:'minggu',月份:'bulan',上課:'masuk sekolah',故障:'rusak',剪:'gunting',倒掉:'buang',救命:'tolong!',大便:'BAB',冷氣:'AC',開冷氣:'nyalakan AC',關冷氣:'matikan AC',電視:'TV',手機:'HP',手機電池:'baterai HP',臉書:'Facebook',台灣:'Taiwan',印尼:'Indonesia',回印尼:'pulang ke Indonesia',台北:'Taipei',台中:'Taichung',高雄:'Kaohsiung',雅加達:'Jakarta',英文:'bahasa Inggris',中文:'bahasa Mandarin',印尼文:'bahasa Indonesia',台語:'bahasa Taiwan',今天晚上:'malam ini',穿:'pakai',肝:'hati',出來:'keluar',照片:'foto',掃地:'menyapu',擦:'lap',幼稚園:'TK',居留證:'ARC',功課:'PR',寫功課:'mengerjakan PR',出門:'keluar',打嗝:'cegukan',奶:'susu',下次:'lain kali',年輕:'muda',大聲:'keras',小聲:'pelan',離開:'pergi',放:'taruh',住院:'rawat inap',睡覺:'tidur',星期一:'Senin',星期二:'Selasa',星期三:'Rabu',星期四:'Kamis',星期五:'Jumat',星期六:'Sabtu',星期天:'Minggu',想念:'kangen',收進來:'bawa masuk',保管:'simpan',騎:'naik motor',綁:'ikat',休:'libur',做:'buat',晚:'larut malam',早:'pagi',帶:'bawa',等一下:'sebentar',倒:'tuang',老公:'suami',老婆:'istri',小姐:'nona',煮飯:'masak nasi',插頭:'colokan',告訴:'beri tahu',保鮮膜:'plastik wrap',衣櫃:'lemari baju',悠遊卡:'EasyCard',紅包:'angpao',土司:'roti tawar',吐司:'roti tawar',電話:'telepon',請假:'cuti',海:'laut',馬桶:'kloset',胃痛:'sakit lambung',腰痛:'sakit pinggang',過期:'kedaluwarsa',臭掉:'busuk',復健:'terapi',閃電:'petir',打雷:'guntur',祈禱:'berdoa',禱告:'berdoa',遺失:'hilang',幫傭:'pembantu',看護:'perawat',媽媽:'ibu',放進:'masukkan',鴨子:'bebek',燙:'panas'};
+const lab=t=>{const e=t?.e;if(t?.u)return t.u[1]==='$'?'dolar Taiwan':t.u[2];if(t?.k==='g')return QS[t.s]?.replace('?','')||'';if(!e)return'';return e.pic==='man'&&e.k==='p'?'dia':LAB[t.s]||LAB[e.zh[0]]||e.id[0]||''},nlab=t=>FN[t.s]?.id[0]||t.e.id[0];
 /* ---------- words -> cards ---------- */
 const AUX=/^(去|來|會|開始|記得|忘記|喜歡|幫忙|陪|帶|需要|等|學|停|打開電器|知道|說|找|想|用|使用|在)$/;
 function plan(tok,text){const cards=[];let c=null,pend=null,fp=[],mods=[],neg=null,num=null,link=0,ago=0;
  const start=t=>{c={a:pend??t.a,b:t.b,p:[],q:0};pend=null;cards.push(c)},ext=t=>{if(c){if(pend==null)c.b=t.b}else pend??=t.a};
- const flushNum=()=>{if(num&&c){c.p.push({k:'#',...num});num=null}};
+ const flushNum=()=>{if(num&&c){c.p.push({k:'#',l:lab(num),...num});num=null}};
  const close=()=>{c=null;link=0};
  const endClause=()=>{// what was said without anything after it stands on its own: yes, no, a number
-  if(num){if(!c)start(num);c.p.push({k:'#',...num});c.b=num.b;num=null}
-  const last=neg||mods.at(-1);if(last){if(!c)start(last);c.p.push({k:'w',pic:neg?'❌':last.e.pic||'✅'});c.b=last.b;if(neg&&/還沒/.test(neg.s))c.p.push({k:'w',pic:'⏳'})}
-  else if(pend!=null&&!c){const e=Z.get(text.slice(pend,ago).trim());c={a:pend,b:ago,p:e?[{k:'a',e}]:[],q:0,bare:!e};cards.push(c)}
-  if(c)c.b=Math.max(c.b,ago);neg=null;mods=[];pend=null;if(c&&fp.length)for(const f of fp)c.p.push({k:'w',pic:f});fp=[];close()};
+  if(num){if(!c)start(num);c.p.push({k:'#',l:lab(num),...num});c.b=num.b;num=null}
+  const last=neg||mods.at(-1);if(last){if(!c)start(last);c.p.push({k:'w',pic:neg?'❌':last.e.pic||'✅',l:neg?nlab(neg):lab(last)});c.b=last.b;if(neg&&/還沒/.test(neg.s))c.p.push({k:'w',pic:'⏳'})}
+  else if(pend!=null&&!c){const e=Z.get(text.slice(pend,ago).trim());c={a:pend,b:ago,p:e?[{k:'a',e,l:lab({e})}]:[],q:0,bare:!e};cards.push(c)}
+  if(c)c.b=Math.max(c.b,ago);neg=null;mods=[];pend=null;if(c&&fp.length)for(const f of fp)c.p.push({k:'w',pic:f.e.pic,l:lab(f)});fp=[];close()};
  const add=(t,part,shut)=>{if(shut)close();if(!c)start(t);else if(pend!=null)pend=null;c.b=t.b;
-  for(const f of fp){const al=f==='🧍 ☝️'&&neg;c.p.push({k:'w',pic:f,neg:al?1:0});if(al)neg=null}fp=[];
-  for(const m of mods){if(m.s==='想'&&/^[vna]$/.test(t.k))c.p.push({k:'w',pic:'💭'});else if(/^(可以|能|能夠|可)$/.test(m.s))c.p.push({k:'w',pic:'✅'});else if(/^(必須|得要)$/.test(m.s))c.p.push({k:'w',pic:'❗'});else if(/^(要|想要)$/.test(m.s)&&t.k==='n')c.p.push({k:'w',pic:'🤲'})}mods=[];
+  for(const f of fp){const al=f.e.pic==='🧍 ☝️'&&neg;c.p.push({k:'w',pic:f.e.pic,l:lab(f),neg:al?1:0,nl:al?nlab(neg):''});if(al)neg=null}fp=[];
+  for(const m of mods){if(m.s==='想'&&/^[vna]$/.test(t.k))c.p.push({k:'w',pic:'💭',l:lab(m)});else if(/^(可以|能|能夠|可)$/.test(m.s))c.p.push({k:'w',pic:'✅',l:lab(m)});else if(/^(必須|得要)$/.test(m.s))c.p.push({k:'w',pic:'❗',l:lab(m)});else if(/^(要|想要)$/.test(m.s)&&t.k==='n')c.p.push({k:'w',pic:'🤲',l:lab(m)})}mods=[];
   // 'not' belongs to the action, not to the person or the day in front of it
   const later=neg&&/^[pt]$/.test(part.k)&&(()=>{for(let j=tok.indexOf(t)+1;tok[j]&&tok[j].k!=='.'&&tok[j].k!=='?';j++)if(/^[vna]$/.test(tok[j].k))return 1})();
-  if(neg&&!later&&/^[pt]$/.test(part.k)){c.p.push({k:'w',pic:'❌'});neg=null}
-  if(neg&&!later){part.neg=1;if(/還沒/.test(neg.s))part.yet=1;neg=null}
-  if(num){if(part.k==='n'||part.k==='p')part.num=num.v;else c.p.push({k:'#',...num});num=null}
-  c.p.push(part);link=0;return c};
+  if(neg&&!later&&/^[pt]$/.test(part.k)){c.p.push({k:'w',pic:'❌',l:nlab(neg)});neg=null}
+  if(neg&&!later){part.neg=1;part.nl=nlab(neg);if(/還沒/.test(neg.s))part.yet=1;neg=null}
+  if(num){if(part.k==='n'||part.k==='p')part.num=num.v;else c.p.push({k:'#',l:lab(num),...num});num=null}
+  part.l??=lab(t);c.p.push(part);link=0;return c};
  const cnt=()=>c?c.p.length+c.q:0,has=k=>c&&c.p.some(p=>p.k===k);
  for(let i=0;i<tok.length;i++){const t=tok[i],nx=tok[i+1];ago=t.b;switch(t.k){
   case'.':if(t.q&&c)c.q=1;if(t.q&&!c&&cards.length)cards.at(-1).q=1;{const b=t.a;ago=b;endClause()}break;
   case'?':{if(c||neg||mods.length||num)endClause();}start(t);c.unk=t.s;close();break;
-  case'f':{if(t.e.pic)fp.push(t.e.pic);if(/^(和|跟|與|及|或|或是|或者|還是)$/.test(t.s))link=1;
+  case'f':{if(t.e.pic)fp.push(t);if(/^(和|跟|與|及|或|或是|或者|還是)$/.test(t.s))link=1;
    if(t.s==='好'&&c&&!nx||t.s==='好'&&nx?.k==='.'){ext(t);break}if(c&&!/^(的時候)$/.test(t.s)&&!nx){ext(t);break}pend??=c&&!neg&&!mods.length&&!num?t.a:pend??t.a;if(c&&pend===t.a&&(!nx||nx.k==='.')){pend=null;c.b=t.b}break}
-  case's':if(num&&!c){pend??=num.a}if(c){c.b=t.b;pend=null;if(t.e?.pic)c.p.push({k:'w',pic:t.e.pic});if(/^[嗎呢]$/.test(t.s))c.q=1;if(t.s==='的')link=2}else if(/^[嗎]$/.test(t.s)&&cards.length&&mods.length)c=null,pend??=t.a;else pend??=t.a;if(t.s==='嗎'&&(neg||mods.length)){endClause();if(cards.length){cards.at(-1).q=1;cards.at(-1).b=t.b}}break;
-  case'g':{const tail=!nx||nx.k==='.'||nx.k==='s';if(tail){if(/^了/.test(t.s)&&c){c.b=t.b;c.q=1;c.done=1;pend=null}else if(c&&cnt()<3&&/嗎$/.test(t.s)===false){c.b=t.b;c.q=1}else{const p0=pend;close();pend=p0;start(t);c.p.push({k:'w',pic:'✅'});c.q=1}}else{pend??=t.a;if(c){const who=c.p.every(p=>p.k==='p'||p.k==='t');if(!who)close();else c.b=t.b,pend=null}ask1=t.s;(c||(pendQ=1))&&c&&(c.q=1)}break}
+  case's':if(num&&!c){pend??=num.a}if(c){c.b=t.b;pend=null;if(t.e?.pic)c.p.push({k:'w',pic:t.e.pic,l:lab(t)});if(/^[嗎呢]$/.test(t.s))c.q=1;if(t.s==='的')link=2}else if(/^[嗎]$/.test(t.s)&&cards.length&&mods.length)c=null,pend??=t.a;else pend??=t.a;if(t.s==='嗎'&&(neg||mods.length)){endClause();if(cards.length){cards.at(-1).q=1;cards.at(-1).b=t.b}}break;
+  case'g':{const tail=!nx||nx.k==='.'||nx.k==='s';if(tail){if(/^了/.test(t.s)&&c){c.b=t.b;c.q=1;c.done=1;pend=null}else if(c&&cnt()<3&&/嗎$/.test(t.s)===false){c.b=t.b;c.q=1}else{const p0=pend;close();pend=p0;start(t);c.p.push({k:'w',pic:'✅',l:lab(t)});c.q=1}}else{pend??=t.a;if(c){const who=c.p.every(p=>p.k==='p'||p.k==='t');if(!who)close();else c.b=t.b,pend=null}ask1=t.s;(c||(pendQ=1))&&c&&(c.q=1)}break}
   case'x':case'o':if(t.k==='x'){if(neg&&t.a===neg.b){neg={...t,s:neg.s+t.s,a:neg.a}}else neg=t}else if(neg){neg={...neg,s:neg.s+t.s,b:t.b}}else mods.push(t);if(c&&c.p.some(p=>p.k!=='p'&&p.k!=='t'&&p.k!=='n')){const z=c;pend??=t.a}else if(!c)pend??=t.a;break;
   case'#':if(num)flushNum();if(t.u){num=null;add(t,{k:'#',v:t.v,u:t.u},cnt()>2);break}num=t;if(c&&(has('v')&&has('n')||cnt()>2)){pend=pend??t.a}else if(!c)pend??=t.a;break;
-  case'u':{const v=num;num=null;const q=!v;if(q&&c?.p.at(-1)?.k==='q'){c.b=t.b;c.p.at(-1).unit=t.u[0];break}const p={k:'#',v:v?v.v:'',u:t.u};if(cnt()>2)close(),pend??=v?.a;add({...t,a:v?v.a:t.a},p);if(nx?.k==='#'&&t.w==='分');break}
+  case'u':{const v=num;num=null;const q=!v;if(q&&c?.p.at(-1)?.k==='q'){c.b=t.b;c.p.at(-1).unit=t.u[0];c.p.at(-1).l='berapa '+t.u[2];break}const p={k:'#',v:v?v.v:'',u:t.u,l:lab(t)};if(cnt()>2)close(),pend??=v?.a;add({...t,a:v?v.a:t.a},p);if(nx?.k==='#'&&t.w==='分');break}
   case'm':if(num)num.b=t.b;if(c&&pend==null)c.b=t.b;break;
   case'c':{let h=t.h,l=0;const pr=c&&c.p.findLast(p=>p.k==='t'),per=pr?.per;if(per){if(per==='pm'&&h<12)h+=12;if(per==='noon'&&h<6)h+=12;if(per==='night'){if(h<5||h===12)h=h%12;else if(h<12)h+=12}if(per==='am'&&h===12)h=0;l=1;pr.drop=pr.lone}else if(h>12)l=1;add(t,{k:'c',h,m:t.m,l},c&&!(has('t')&&cnt()<4)&&!onlyP(c));break}
   case't':add(t,{k:'t',pic:t.e.pic,per:PER(t.s),lone:/^(🌅|☀️|🌇|🌙|🌙 💤)$/.test(t.e.pic)},c&&!has('t')&&!onlyP(c)||cnt()>2);break;
@@ -1798,55 +1803,68 @@ let GS=null;try{GS=new Intl.Segmenter('en',{granularity:'grapheme'})}catch{}
 const glen=e=>GS?[...GS.segment(e)].length:1,FACEY=/^(😀|😄|🙂|😐|😢|😣|🤢|😠|😕|😮|😴|😋|🥵|🥶|😌|😩|🤒|🤧|😵‍💫|🤮|🤕|😨|😟|😑|😰|😳|🥰|😭|🤔|😵|😮‍💨|😓)$/u,ALT={eat:'🍴',drink:'🥤',walk:'🚶',sleep:'🛌',sit:'🪑',stand:'🧍',run:'🏃',fall:'🤕',bow:'🙇',please:'🙏',write:'✍️',phone:'📱',point:'👉'};
 const split=pic=>{let p=pic,neg=0;if(p[0]==='!'){neg=1;p=p.slice(1)}const g=p.split(' ');return{neg,g}};
 const who=e=>e.pic==='me'||e.pic==='you'?{who:e.pic}:e.pic==='man'?{who:'man'}:{who:'man',e:e.pic};
+const L=(...a)=>a.filter(Boolean).join(' ');
 function slots(c){const S=[],P=c.p.map(p=>({...p}));let actor=null;
- const face=(o,x={})=>({t:'person',...o,...x});
- const thing=(pic,p={})=>{const{neg,g}=split(pic);if(/^[DW]-?\d/.test(g[0]))return{t:'days',d:g[0],sub:g[1],neg:p.neg||neg};return{t:'e',e:g[0],sub:g[1],neg:p.neg||neg,num:p.num,yet:p.yet}};
+ // every picture carries its own word: l; w = me / you, so those two always look different
+ const face=(o,l,x={})=>({t:'person',...o,...x,l});const nl=p=>L(p.nl,p.l);
+ const thing=(pic,p={},l=nl(p))=>{const{neg,g}=split(pic);if(/^[DW]-?\d/.test(g[0]))return{t:'days',d:g[0],sub:g[1],neg:p.neg||neg,l};return{t:'e',e:g[0],sub:g[1],neg:p.neg||neg,num:p.num,yet:p.yet,l}};
  for(let i=0;i<P.length;i++){const p=P[i];if(p.gone)continue;
-  if(p.k==='p'){let j=i+1;while(P[j]&&(P[j].k==='w'||P[j].k==='t'))j++;const n=P[j],m=n&&/^[va]$/.test(n.k)&&n.e?.pic;if(!p.no&&!p.num&&m&&!n.neg&&!n.actor&&(m[0]==='@'||/^(me|you|man)$/.test(p.e.pic)&&FACEY.test(m.split(' ')[0]))){n.actor=p.e;for(let q=i+1;q<j;q++);continue}
-   S.push({...face(who(p.e)),num:p.num>1?p.num:0});continue}
-  if(p.k==='w'){S.push(p.pic==='/'?{t:'num',v:'/'}:thing(p.pic,p));continue}
-  if(p.k==='#'){const u=p.u;S.push({t:'num',v:String(p.v===.5?'½':p.v)+(u?u[1]:''),e:u?.[0]});continue}
-  if(p.k==='c'){S.push({t:'clock',h:p.h,m:p.m,l:p.l});continue}
-  if(p.k==='t'){if(!p.drop)S.push(thing(p.pic));continue}
-  if(p.k==='q'){S.push(thing(p.unit?p.unit+' ❓':p.e.pic));c.qd=1;continue}
-  const pic=p.e.pic;
+  if(p.k==='p'){let j=i+1;while(P[j]&&(P[j].k==='w'||P[j].k==='t'))j++;const n=P[j],m=n&&/^[va]$/.test(n.k)&&n.e?.pic;if(!p.no&&!p.num&&m&&!n.neg&&!n.actor&&(m[0]==='@'||/^(me|you|man)$/.test(p.e.pic)&&FACEY.test(m.split(' ')[0]))){n.actor=p.e;n.al=p.l;continue}
+   S.push({...face(who(p.e),nl(p)),num:p.num>1?p.num:0});continue}
+  if(p.k==='w'){S.push(p.pic==='/'?{t:'num',v:'/',l:p.l}:thing(p.pic,p));continue}
+  if(p.k==='#'){const u=p.u;S.push({t:'num',v:String(p.v===.5?'½':p.v)+(u?u[1]:''),e:u?.[0],l:p.l});continue}
+  if(p.k==='c'){S.push({t:'clock',h:p.h,m:p.m,l:`jam ${p.h}.${String(p.m).padStart(2,0)}`});continue}
+  if(p.k==='t'){if(!p.drop)S.push(thing(p.pic,{},p.l));continue}
+  if(p.k==='q'){S.push(thing(p.unit?p.unit+' ❓':p.e.pic,{},p.l));c.qd=1;continue}
+  const pic=p.e.pic,after=P[i+1];
+  // 'ride a motorbike' + 'motorbike': the first picture already says it
+  if(p.k==='v'&&after?.k==='n'&&!after.num&&p.l.split(' ').length>1&&p.l.endsWith(' '+after.l)&&split(pic).g[0]===split(after.e.pic).g[0])after.gone=1;
   if(p.k==='a'){
-   if(pic==='∅'){const o=S.findLast(s=>s.t==='e');if(o){o.neg=1;o.fade=1}else S.push({t:'e',e:'🫙',neg:1});continue}
-   if(/^(BIG|SMALL|MANY)$/.test(pic)){const nxt=P[i+1]?.k==='n'&&P[i+1],pr=!nxt&&S.findLast(s=>s.t==='e');const e=nxt?split(nxt.e.pic).g[0]:pr?pr.e:pic==='MANY'?'📦':'⚪';const s={t:pic,e,neg:p.neg};if(nxt)nxt.gone=1;if(pr)S.splice(S.indexOf(pr),1,s);else S.push(s);continue}}
+   if(pic==='∅'){const o=S.findLast(s=>s.t==='e');if(o){o.neg=1;o.fade=1;o.l=L(o.l,nl(p))}else S.push({t:'e',e:'🫙',neg:1,l:nl(p)});continue}
+   if(/^(BIG|SMALL|MANY)$/.test(pic)){const nxt=P[i+1]?.k==='n'&&P[i+1],pr=!nxt&&S.findLast(s=>s.t==='e');const e=nxt?split(nxt.e.pic).g[0]:pr?pr.e:pic==='MANY'?'📦':'⚪',o=nxt?nxt.l:pr?pr.l:'';const s={t:pic,e,neg:p.neg,l:pic==='MANY'&&!p.neg?L(p.l,o):L(o,nl(p))};if(nxt)nxt.gone=1;if(pr)S.splice(S.indexOf(pr),1,s);else S.push(s);continue}}
   if(pic[0]==='@'){const[a,...r]=pic.slice(1).split(' '),[pose,f,h]=a.split('/'),o=p.actor?who(p.actor):{who:'any'};let hold=h,sub=r[0];
-   if(p.neg){const n=/^[na]$/.test(P[i+1]?.k)&&P[i+1];if(n){n.neg=1;S.push({t:'e',e:h||ALT[pose]||'✋'})}else if(p.actor){S.push(face(o));S.push({t:'e',e:h||ALT[pose]||sub||'✋',neg:1,yet:p.yet})}else S.push({t:'e',e:h||ALT[pose]||sub||'✋',neg:1,yet:p.yet});continue}
-   let j=i+1;while(P[j]&&(P[j].k==='w'||P[j].k==='a'))j++;const n=P[j];if(/^(eat|give|carry)$/.test(pose)&&n?.k==='n'&&!n.gone&&!n.neg&&!(n.num>1)&&!/^[🏪🏬]/u.test(n.e.pic)&&P[j-1]?.k!=='a'&&!P.slice(j+1).some(x=>x.e?.pic==='∅')){hold=split(n.e.pic).g[0];n.gone=1;if(n.num===1)S.one=1;if(split(n.e.pic).g[1])sub=split(n.e.pic).g[1]}
-   S.push(face(o,{pose,face:f,hold,sub}));if(S.one){S.push({t:'num',v:'1'});S.one=0}continue}
-  if(p.actor){S.push(face(who(p.actor),{fe:pic.split(' ')[0],sub:pic.split(' ')[1]}));continue}
-  if(p.neg&&p.k==='v'&&P[i+1]?.k==='n'){P[i+1].neg=1;S.push(thing(pic));continue}
+   if(p.neg){const n=/^[na]$/.test(P[i+1]?.k)&&P[i+1];if(n){n.neg=1;S.push({t:'e',e:h||ALT[pose]||'✋',l:nl(p)})}else if(p.actor){S.push(face(o,p.al));S.push({t:'e',e:h||ALT[pose]||sub||'✋',neg:1,yet:p.yet,l:nl(p)})}else S.push({t:'e',e:h||ALT[pose]||sub||'✋',neg:1,yet:p.yet,l:nl(p)});continue}
+   let j=i+1;while(P[j]&&(P[j].k==='w'||P[j].k==='a'))j++;const n=P[j];let one=0,l=L(p.al,p.l);if(/^(eat|give|carry)$/.test(pose)&&n?.k==='n'&&!n.gone&&!n.neg&&!(n.num>1)&&!/^[🏪🏬]/u.test(n.e.pic)&&P[j-1]?.k!=='a'&&!P.slice(j+1).some(x=>x.e?.pic==='∅')){hold=split(n.e.pic).g[0];n.gone=1;l=/^makan /.test(n.l)&&p.l==='makan'?L(p.al,n.l):L(l,n.l);one=n.num===1;if(split(n.e.pic).g[1])sub=split(n.e.pic).g[1]}
+   S.push(face(o,l,{pose,face:f,hold,sub}));if(one)S.push({t:'num',v:'1'});continue}
+  if(p.actor){S.push(face(who(p.actor),L(p.al,p.l),{fe:pic.split(' ')[0],sub:pic.split(' ')[1]}));continue}
+  if(p.neg&&p.k==='v'&&P[i+1]?.k==='n'){P[i+1].neg=1;S.push(thing(pic,{},nl(p)));continue}
   S.push(thing(pic,p))}
  if(c.q&&!c.qd)S.push({t:'q'});if(!S.length)return null;return S.slice(0,6)}
 const dayOf=d=>{const m=/^([DW])(-?\d+)/.exec(d);if(m[1]==='D')return+m[2];return((+m[2]-new Date().getDay())+7)%7};
-function lay(S){const wide=s=>s.t==='days'&&Math.abs(dayOf(s.d))>1&&S.length>1,rows=[];const n=S.length;
+const wideDay=(s,S)=>s.t==='days'&&Math.abs(dayOf(s.d))>1&&S.length>1;
+// strip: pictures side by side, for the list on the page. Without it: a square, for full screen
+function rowsOf(S,strip){const wide=s=>wideDay(s,S),rows=[],n=S.length;
  if(S.some(wide)){let r=[];for(const s of S)if(wide(s)){if(r.length)rows.push(r);rows.push([s]);r=[]}else{r.push(s);if(r.length===3){rows.push(r);r=[]}}if(r.length)rows.push(r)}
- else if(n<3)rows.push(S);else if(n===3)rows.push(S.slice(0,2),S.slice(2));else{const w=n>4?3:2;for(let i=0;i<n;i+=w)rows.push(S.slice(i,i+w))}
- const out=[];rows.forEach((r,y)=>r.forEach((s,x)=>{const W=380/r.length,HH=380/rows.length,cx=10+W*(x+.5),cy=10+HH*(y+.5),z=n===1?225:Math.min(W*.8,HH*.68,155);out.push(...one(s,cx,cy,z,W,HH))}));return out}
+ else if(n<3||strip&&n===3)rows.push(S);else if(n===3)rows.push(S.slice(0,2),S.slice(2));else{const w=strip&&n>4?3:2;for(let i=0;i<n;i+=w)rows.push(S.slice(i,i+w))}return rows}
+const LW=s=>[...s].reduce((a,c)=>a+(/[ilj.,!' ]/.test(c)?.3:/[mwMW]/.test(c)?.86:/[A-Z]/.test(c)?.7:.57),0);
+// the word: one line when it fits, otherwise two
+function word(l,W,max){const f=a=>Math.min(max,(W-10)/Math.max(...a.map(LW)));let a=[l],z=f(a);if(z<max*.92&&l.includes(' ')){const w=l.split(' ');let b=a,bz=z;for(let i=1;i<w.length;i++){const t=[w.slice(0,i).join(' '),w.slice(i).join(' ')],q=f(t);if(q>bz)b=t,bz=q}if(bz>z*1.12)a=b,z=bz}return{a,z:Math.floor(z)}}
+function lay(S,strip){const rows=rowsOf(S,strip),n=S.length,H=!strip?400:rows.length>1?rows.length*(n>4?170:200):n===3?215:n===1?300:270,out=[];
+ rows.forEach((r,y)=>{const W=388/r.length,HH=(H-12)/rows.length,ws=r.map(s=>s.l?word(s.l,/^(me|you)$/.test(s.who)?W-26:W,n===1?52:r.length>2?31:37):null),LH=Math.max(0,...ws.map(w=>w?w.z*1.12*w.a.length+6:0)),PH=HH-LH;
+  r.forEach((s,x)=>{const cx=6+W*(x+.5),top=6+HH*y,z=n===1?Math.min(225,PH*.8):Math.min(W*.8,PH*.74,155);out.push(...one(s,cx,top+PH*.5,z,W,PH));
+   if(ws[x])out.push({t:'lab',a:ws[x].a,x:R(cx),y:R(top+PH+LH/2-2),s:ws[x].z,...(/^(me|you)$/.test(s.who)?{w:s.who}:{})})})});return{h:H,items:out}}
 const R=v=>Math.round(v);
-function one(s,x,y,z,W,HH){const n=W<380||HH<380?2:1;const o=[];const sub=(e,k=.42)=>e&&o.push({t:'pic',e,x:R(x+z*.44),y:R(y+z*.36),s:R(z*k/Math.min(2,glen(e)))}),no=()=>{if(s.neg)o.push({t:'mark',k:'no',x:R(x),y:R(y),s:R(z*.92)});if(s.yet)o.push({t:'pic',e:'⏳',x:R(x+z*.46),y:R(y+z*.42),s:R(z*.36)})};
+function one(s,x,y,z,W,HH){const n=W<380?2:1;const o=[];const sub=(e,k=.42)=>e&&o.push({t:'pic',e,x:R(x+z*.44),y:R(y+z*.36),s:R(z*k/Math.min(2,glen(e)))}),no=()=>{if(s.neg)o.push({t:'mark',k:'no',x:R(x),y:R(y),s:R(z*.92)});if(s.yet)o.push({t:'pic',e:'⏳',x:R(x+z*.46),y:R(y+z*.42),s:R(z*.36)})};
  switch(s.t){
- case'person':{const k=Math.min(z,190)*(s.pose==='sleep'&&n>1?.55:/^(write|point|wave|please|photo|stop|cheer)$/.test(s.pose)?.74:s.pose&&s.hold?.84:.95),sc=k/129;const dx=s.hold||s.pose==='give'?-.16*k:0;o.push({t:'person',who:s.who,...(s.e?{e:s.e}:{}),...(s.fe?{fe:s.fe}:{}),x:R(x+dx),y:R(y-z*.04+124.4*sc),s:+sc.toFixed(3),pose:s.pose,face:s.face||'smile',hold:s.hold});if(s.sub)o.push({t:'pic',e:s.sub,x:R(x+z*.46),y:R(y-z*.4),s:R(z*.34)});if(s.num)o.push({t:'num',v:String(s.num),x:R(x+z*.5),y:R(y+z*.4),s:R(z*.4)});break}
+ case'person':{const k=Math.min(z,190)*(s.pose==='sleep'&&n>1?.55:/^(walk|run|fall)$/.test(s.pose)?.72:/^(belly|head|throat|tooth|back|chest)$/.test(s.pose)?.64:s.pose==='give'?.72:/^(write|point|wave|please|photo|stop|cheer)$/.test(s.pose)?.74:s.pose&&s.hold?.84:.95),sc=k/129;const dx=s.hold||s.pose==='give'?-.16*k:0;o.push({t:'person',who:s.who,...(s.e?{e:s.e}:{}),...(s.fe?{fe:s.fe}:{}),x:R(x+dx),y:R(y-z*.04+124.4*sc),s:+sc.toFixed(3),pose:s.pose,face:s.face||'smile',hold:s.hold});if(s.sub)o.push({t:'pic',e:s.sub,x:R(x+z*.46),y:R(y-z*.4),s:R(z*.34)});if(s.num)o.push({t:'num',v:String(s.num),x:R(x+z*.5),y:R(y+z*.4),s:R(z*.4)});break}
  case'e':{const c=s.num>1&&s.num<=5&&Number.isInteger(s.num)?s.num:1,L=glen(s.e);
   if(s.num){const per=c>3?Math.ceil(c/2):c,rw=Math.ceil(c/per),g=Math.min(z*.8,(W-16)/per,HH*.6/rw);o.push({t:'pic',e:s.e,x:R(x),y:R(y-z*.2),s:R(g*.92/L),n:c,gap:R(g),per});o.push({t:'num',v:String(s.num===.5?'½':s.num),x:R(x),y:R(y+z*.46),s:R(z*.36)});if(s.neg)o.push({t:'mark',k:'no',x:R(x),y:R(y-z*.1),s:R(z*.8)});break}
   const nb=s.sub?.88:1;o.push({t:'pic',e:s.e,x:R(x-(s.sub?z*.08:0)),y:R(y-(s.sub?z*.05:0)),s:R(z*nb/(L>1?Math.min(L,3)*.85:1)),...(s.fade?{fade:true}:{})});sub(s.sub);no();break}
  case'BIG':case'SMALL':{const b=s.t==='BIG',S1=z*.36,S2=z*.72;o.push({t:'pic',e:s.e,x:R(x-z*.38),y:R(y+z*.18),s:R(S1)},{t:'pic',e:s.e,x:R(x+z*.2),y:R(y),s:R(S2)},{t:'ring',x:R(b?x+z*.2:x-z*.38),y:R(b?y:y+z*.18),s:R(b?z:z*.54)});no();break}
  case'MANY':o.push({t:'pic',e:s.e,x:R(x),y:R(y),s:R(z*.36),n:9,per:3,gap:R(z*.38)});no();break;
  case'num':{if(s.e){o.push({t:'pic',e:s.e,x:R(x),y:R(y-z*.24),s:R(z*.56)});o.push({t:'num',v:s.v,x:R(x),y:R(y+z*.34),s:R(Math.min(z*.42,W*1.5/s.v.length))})}else o.push({t:'num',v:s.v,x:R(x),y:R(y),s:R(Math.min(z*.7,W*1.4/s.v.length))});break}
- case'clock':{o.push({t:'clock',h:s.h,m:s.m,x:R(x),y:R(y-z*.14),s:R(Math.min(z*.78,170)),label:!!s.l});if(!s.l)o.push({t:'num',v:s.h+':'+String(s.m).padStart(2,0),x:R(x),y:R(y+z*.45),s:R(z*.24)});break}
+ case'clock':{o.push({t:'clock',h:s.h,m:s.m,x:R(x),y:R(y),s:R(Math.min(z*.95,190)),label:false});if(s.h>12||!s.h)o.push({t:'pic',e:s.h>=18||!s.h?'🌙':'☀️',x:R(x+z*.5),y:R(y-z*.36),s:R(z*.32)});break}
  case'days':{const d=dayOf(s.d),f=Math.min(0,d),t=Math.max(0,d);o.push({t:'days',from:f,to:t,hi:[d],x:R(x),y:R(y-(s.sub?z*.16:0)),w:R(Math.min(W-6,(t-f+1)*86))});if(s.sub)o.push({t:'pic',e:s.sub,x:R(x),y:R(y+z*.42),s:R(z*.36)});break}
  case'q':o.push({t:'mark',k:'q',x:R(x),y:R(y),s:R(z*.72)})}return o}
-const OPT=(a,b)=>[a,b].map(([zh,tr],i)=>({zh,tr,items:[{t:'mark',k:i?'no':'yes',x:200,y:200,s:i?190:210}]}));
+const OPT=(a,b)=>[a,b].map(([zh,tr],i)=>({zh,tr,items:[{t:'mark',k:i?'no':'yes',x:200,y:165,s:i?170:190},{t:'lab',a:[tr],x:200,y:335,s:Math.min(60,R(360/LW(tr)))}]}));
 function reply(text,cards){if(!cards.some(c=>c.q||c.qq))return null;const u=cards.findLast(c=>c.q||c.qq),z=text.slice(u.a,u.b+1),q=u.p.find(p=>p.k==='q')?.e.zh[0];
  if(/(幾|多少|多久)/.test(z)||q==='什麼時候')return{kind:'number',options:[]};if(q)return null;
  const M=[[/了沒|了嗎|過嗎|完.*嗎/,['好了','Sudah'],['還沒','Belum']],[/可以|可不可以|能|行/,['可以','Boleh'],['不行','Tidak bisa']],[/要|想/,['要','Mau'],['不要','Tidak mau']],[/有/,['有','Ada'],['沒有','Tidak ada']],[/會/,['會','Bisa'],['不會','Tidak bisa']],[/好/,['好','Baik'],['不好','Tidak']]].find(m=>m[0].test(z));return{kind:'choice',options:M?OPT(M[1],M[2]):OPT(['對','Ya'],['不對','Bukan'])}}
 const trim=s=>s.replace(/^[\s，、。；：,;:.「」『』（）()“”"]+|[\s，、。；：,;:.「」『』（）()“”"]+$/g,'');
 const gloss=(tok,c)=>tok.filter(t=>t.a>=c.a&&t.b<=c.b).map(t=>t.src??(t.k==='.'?'':t.k==='#'?String(t.v):t.k==='c'?`jam ${t.h}${t.m?'.'+String(t.m).padStart(2,0):''}`:t.k==='u'?t.u[2]:t.k==='m'?'':t.k==='?'?'':t.e?.k==='p'&&t.e.pic==='man'?'dia':t.e?.id[0]||'')).filter(Boolean).join(' ').replace(/^./,c=>c.toUpperCase());
+const pack=s=>{const row=lay(s,1);return{items:lay(s).items,row,...(s.length>2||s.some(x=>wideDay(x,s))?{wide:1}:{})}};
 function build(text,tok,src){const C=plan(tok,text);ask1='';pendQ=0;const miss=[],panels=[];
- for(let i=0;i<C.length;i++){const c=C[i],a=i?c.a:0,b=C[i+1]?C[i+1].a:text.length,zh=trim(text.slice(a,b));if(!zh)continue;const s=c.unk?null:slots(c);if(!s)miss.push(c.unk||zh);panels.push({zh,tr:src?'':gloss(tok,c),items:s?lay(s):[{t:'none'}]})}
+ for(let i=0;i<C.length;i++){const c=C[i],a=i?c.a:0,b=C[i+1]?C[i+1].a:text.length,zh=trim(text.slice(a,b));if(!zh)continue;const s=c.unk?null:slots(c);if(!s)miss.push(c.unk||zh);panels.push({zh,tr:src?'':gloss(tok,c),...(s?pack(s):{items:[{t:'none'}],row:{h:270,items:[{t:'none'}]}})})}
  return{text,tr:src||(tok.filter(t=>t.k!=='.').length===1?gloss(tok,{a:0,b:text.length}):''),panels:panels.slice(0,24),more:Math.max(0,panels.length-24),reply:reply(text,C)||{kind:'none',options:[]},miss}}
 const norm=s=>s.normalize('NFC').replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-65248)).replace(/臺/g,'台').replace(/那裏|那裡/g,'那裡').replace(/裏/g,'裡').replace(/妳/g,'你').replace(/ㄟ/g,'').trim();
 const zh=t=>{t=norm(t);return build(t,cut(t))};
@@ -1955,7 +1973,7 @@ const id=t=>{t=t.normalize('NFC').trim();const T=idTok(t);if(!T.length)return bu
  let z='';const tok=[];for(const c of cl){const R=c.length?order(c):[];for(const g of R){if(!g.z)continue;if(/[A-Za-z]/.test(g.z)&&z&&!/\s$/.test(z))z+=' ';const a=z.length;z+=g.z;if(g.k==='?')tok.push({a,b:z.length,x:1})}if(R.length&&c!==cl.at(-1)&&!(!c.end&&0))z+=c.end?(c.end.q&&/[嗎？]$/.test(z)?'？':c.end.z):'，';if(c.end?.q&&!c.hasQ&&R.length&&!/(嗎|什麼|哪裡|幾|多少|誰|多少錢|怎麼|為什麼|什麼時候|多久)/.test(z.slice(-14)))z=z.replace(/[，。？]$/,'')+'嗎？'}
  z=z.replace(/[，。]+$/,'').replace(/，+/g,'，');
  const k=cut(z);return{...build(z,k,t),src:t}};
-return{zh,id,idTok,order,LIST,FN,Z,I,UNIT,MEAS,cut,plan,build,slots,lay,trim,cn}})();
+return{zh,id,idTok,order,LIST,FN,Z,I,UNIT,MEAS,cut,plan,build,slots,lay,lab,LW,trim,cn}})();
 
 </script>
 <script>
@@ -1973,8 +1991,8 @@ const POSES='stand self point pointup pointdown wave stop no please think shrug 
 const BASE={man:'👨',woman:'👩',child:'🧒',old:'🧓',staff:'🧑‍💼',doctor:'🧑‍⚕️',police:'👮'},FACE={happy:'😄',smile:'🙂',neutral:'😐',sad:'😢',pain:'😣',sick:'🤢',angry:'😠',confused:'😕',surprised:'😮',sleepy:'😴',eating:'😋',talk:'😀',hot:'🥵',cold:'🥶'};
 const TAG={me:['#1b1b1b','#fff'],you:['#fff','#1b1b1b']},SIDE={point:['👉','👈'],pointup:['☝️','☝️'],pointdown:['👇','👇'],wave:['👋','👋'],stop:['✋','✋'],please:['🙏','🙏'],cheer:['🙌','🙌'],write:['✍️','✍️'],photo:['📸','📸']};
 const PART={tooth:'🦷',ear:'👂',eye:'👁️',hand:'✋',arm:'💪',leg:'🦵',knee:'🦵',foot:'🦶'},SPOT={head:[0,-.52],throat:[0,-.16],chest:[0,-.08],belly:[0,.02],back:[-.1,-.06]};
-let near=[],LX='en';
-const person=o=>{const w=o.who==='any'?'any':Object.hasOwn(WHO,o.who)?o.who:'man',mine=w==='me'||w==='you'||w==='any',pose=o.pose,K=H===400?1.22:1,s=num(o.s,1,.3,1.6)*K,x=num(o.x,120),y=num(o.y,H-25),f=o.flip?-1:1;
+let near=[],LX='en',NEW=0;
+const person=o=>{const w=o.who==='any'?'any':Object.hasOwn(WHO,o.who)?o.who:'man',mine=w==='me'||w==='you'||w==='any',pose=o.pose,K=H===300&&!NEW?1:1.22,s=num(o.s,1,.3,1.6)*K,x=num(o.x,120),y=num(o.y,H-25),f=o.flip?-1:1;
  let Z=106*s*(w==='child'?.8:1);for(const q of near)if(q!==o&&Math.abs(num(q.y,H-25)-y)<90){const d=Math.abs(num(q.x,120)-x);if(d>20)Z=Math.min(Z,Math.max(44,d*.86))}
  const cy=y-102*s,strong=o.face&&!/^(smile|neutral)$/.test(o.face),fc=o.fe||(Object.hasOwn(FACE,o.face)?FACE[o.face]:'🙂'),g=o.e?'':w==='man'?'\u200d♂️':w==='woman'?'\u200d♀️':'',can=mine||g,at=(e,dx,dy,z)=>pic(e,(x+dx*Z).toFixed(1),(cy+dy*Z).toFixed(1),(z*Z).toFixed(1)),turn=e=>f>0?`<g transform="translate(${2*x} 0) scale(-1 1)">${at(e,0,0,1.25)}</g>`:at(e,0,0,1.25);
  const ill=/pain|sick/.test(o.face),hu=o.hurt||(/^(throat|belly|back|tooth|head)$/.test(pose)&&ill?pose:'');let r='',small=0,k=.72;
@@ -1989,7 +2007,7 @@ const person=o=>{const w=o.who==='any'?'any':Object.hasOwn(WHO,o.who)?o.who:'man
  if(Object.hasOwn(SIDE,pose))r+=at(SIDE[pose][f>0?0:1],.76*f,pose==='pointup'||pose==='wave'?-.05:.2,.56);
  if(o.hold&&pose!=='photo'){const q=pose==='eat'?[.42*f,.36,.5]:pose==='phone'?[.6*f,.02,.5]:pose==='give'?[.86*f,.02,.6]:pose==='carry'?[.7*f,.42,.6]:pose==='hold'?[0,.52,.56]:[.76*f,.3,.6];if(pose==='give')r+=at('🤲',.84*f,.42,.52);r+=at(o.hold,...q)}
  if(o.e&&r.indexOf(o.e)<0)r+=at(o.e,-.62*f,-.42,.66);else if(small)r+=at(fc,.5*f,-.52,.5);
- if(mine&&w!=='any'){const t=(LX==='zh'?['我','你']:['Saya','Anda'])[w==='me'?0:1],z=Math.max(17,Z*.2),W=Math.max(z*2.4,[...t].reduce((a,c)=>a+(c.charCodeAt(0)>0x2e80?1.05:.62),0)*z+z*1.1),ty=Math.min(cy+k*Z+z*.3,H-z*.8);r+=`<rect x="${(x-W/2).toFixed(1)}" y="${(ty-z*.75).toFixed(1)}" width="${W.toFixed(1)}" height="${(z*1.5).toFixed(1)}" rx="${(z*.75).toFixed(1)}" fill="${TAG[w][0]}" stroke="#1b1b1b" stroke-width="3"/><text x="${x}" y="${ty.toFixed(1)}" font-size="${z.toFixed(1)}" font-weight="700" fill="${TAG[w][1]}" text-anchor="middle" dominant-baseline="central" style="font-family:var(--font)">${esc(t)}</text>`}
+ if(mine&&w!=='any'&&!NEW){const t=(LX==='zh'?['我','你']:['Saya','Anda'])[w==='me'?0:1],z=Math.max(17,Z*.2),W=Math.max(z*2.4,[...t].reduce((a,c)=>a+(c.charCodeAt(0)>0x2e80?1.05:.62),0)*z+z*1.1),ty=Math.min(cy+k*Z+z*.3,H-z*.8);r+=`<rect x="${(x-W/2).toFixed(1)}" y="${(ty-z*.75).toFixed(1)}" width="${W.toFixed(1)}" height="${(z*1.5).toFixed(1)}" rx="${(z*.75).toFixed(1)}" fill="${TAG[w][0]}" stroke="#1b1b1b" stroke-width="3"/><text x="${x}" y="${ty.toFixed(1)}" font-size="${z.toFixed(1)}" font-weight="700" fill="${TAG[w][1]}" text-anchor="middle" dominant-baseline="central" style="font-family:var(--font)">${esc(t)}</text>`}
  return r};
 const mark=(k,x,y,s)=>{const r=s/2;return k==='no'?`<path d="M${x-r} ${y-r}L${x+r} ${y+r}M${x+r} ${y-r}L${x-r} ${y+r}" stroke="#fff" stroke-width="${s*.13}" stroke-linecap="round"/><path d="M${x-r} ${y-r}L${x+r} ${y+r}M${x+r} ${y-r}L${x-r} ${y+r}" stroke="#e03131" stroke-width="${s*.08}" stroke-linecap="round"/>`
  :k==='yes'?`<circle cx="${x}" cy="${y}" r="${r}" fill="#2b8a3e" stroke="#fff" stroke-width="4"/><path d="M${x-r*.5} ${y}l${r*.38} ${r*.4} ${r*.65}-${r*.75}" fill="none" stroke="#fff" stroke-width="${s*.13}" stroke-linecap="round" stroke-linejoin="round"/>`
@@ -2012,10 +2030,11 @@ const el=(o,n=0)=>{if(!o||typeof o!=='object')return'';const x=num(o.x,200),y=nu
  case'bubble':{const w=num(o.w,190,40,390),h=num(o.h,130,40,390),[tx,ty]=[].concat(o.tail||[x-w/2,y+h/2+40]).map(v=>num(v,0)),L=x-w/2,T=y-h/2,st='fill="#fff" stroke="#1c1a17" stroke-width="4"';if(o.k==='say'){const bx=Math.min(L+w-34,Math.max(L+34,tx)),up=ty<y,by=up?T:T+h;return `<rect x="${L}" y="${T}" width="${w}" height="${h}" rx="24" ${st}/><path d="M${bx-14} ${by}L${tx} ${ty}L${bx+14} ${by}" ${st} stroke-linejoin="round"/><path d="M${bx-11} ${by+(up?3:-3)}h22" stroke="#fff" stroke-width="7"/>`}
   const c=[Math.min(L+w-20,Math.max(L+20,tx)),Math.min(T+h,Math.max(T,ty))];return `<rect x="${L}" y="${T}" width="${w}" height="${h}" rx="${Math.min(w,h)*.42}" ${st}/>${[.35,.72].map((q,i)=>`<circle cx="${c[0]+(tx-c[0])*q}" cy="${c[1]+(ty-c[1])*q}" r="${i?5:9}" ${st}/>`).join('')}`}
  case'split':return o.dir==='h'?`<path d="M14 ${H/2}h372" stroke="#1c1a17" stroke-width="4" stroke-dasharray="1 12" stroke-linecap="round"/>`:`<path d="M${num(o.x,200)} 14v${H-28}" stroke="#1c1a17" stroke-width="4" stroke-dasharray="1 12" stroke-linecap="round"/>`;
- case'none':return `<rect x="70" y="90" width="260" height="220" rx="28" stroke="#8a8a8a" stroke-width="5" stroke-dasharray="14 13" fill="#f3f3f3"/><text x="200" y="175" font-size="96" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#5c5c5c" style="font-family:var(--font)">?</text><text x="200" y="262" font-size="${dir==='id'?24:30}" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#5c5c5c" style="font-family:var(--font)">${T('沒有圖')}</text>`;
+ case'none':return `<g transform="translate(0 ${(H-400)/2})"><rect x="70" y="90" width="260" height="220" rx="28" stroke="#8a8a8a" stroke-width="5" stroke-dasharray="14 13" fill="#f3f3f3"/><text x="200" y="175" font-size="96" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#5c5c5c" style="font-family:var(--font)">?</text><text x="200" y="262" font-size="${dir==='id'?24:30}" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#5c5c5c" style="font-family:var(--font)">${T('沒有圖')}</text></g>`;
+ case'lab':{const a=[].concat(o.a||''),z=num(o.s,36,8,80),W=Math.max(...a.map(OFF.LW))*z+z*.7,h=a.length*z*1.12+z*.16;return (o.w?`<rect x="${(x-W/2).toFixed(1)}" y="${(y-h/2).toFixed(1)}" width="${W.toFixed(1)}" height="${h.toFixed(1)}" rx="${(z*.5).toFixed(1)}" fill="${TAG[o.w][0]}" stroke="#1b1b1b" stroke-width="2.500"/>`:'')+a.map((t,i)=>`<text x="${x}" y="${(y+(i-(a.length-1)/2)*z*1.12).toFixed(1)}" font-size="${z}" font-weight="500" text-anchor="middle" dominant-baseline="central" fill="${o.w?TAG[o.w][1]:'#4a4a4a'}" style="font-family:var(--font)">${esc(t)}</text>`).join('')}
  case'ring':return `<circle cx="${x}" cy="${y}" r="${s/2}" fill="none" stroke="#e03131" stroke-width="7"/>`;
  case'svg':return `<g transform="translate(${x-s/2} ${y-s/2}) scale(${s/100})">${clean(o.code)}</g>`}return''};
-const draw=(p,h=400,l='en')=>{H=h;LX=l;near=(Array.isArray(p?.items)?p.items:[]).filter(i=>i?.t==='person');const up=/^(shop|hospital)$/.test(p?.bg)?0:h-300;return `<svg viewBox="0 0 400 ${h}" style="aspect-ratio:400/${h}" role="img" aria-label="${esc(p?.zh)}" fill="none">${Object.hasOwn(SC,p?.bg)?`<g transform="translate(0 ${up})">${/^(shop|hospital)$/.test(p.bg)?SC[p.bg].replace(FL,'')+(h>300?FL.replace('279H','379H').replace('8 279','8 379'):FL):SC[p.bg]}</g>`:''}<g fill="#1c1a17">${(Array.isArray(p?.items)?p.items:[]).slice(0,24).map(el).join('')}</g></svg>`};
+const draw=(p,h=400,l='en',row)=>{if(row&&p.row){p={...p,...p.row};h=p.h}H=h;LX=l;NEW=!!p?.row||p?.items?.some(i=>i?.t==='lab');near=(Array.isArray(p?.items)?p.items:[]).filter(i=>i?.t==='person');const up=/^(shop|hospital)$/.test(p?.bg)?0:h-300;return `<svg viewBox="0 0 400 ${h}" style="aspect-ratio:400/${h}" role="img" aria-label="${esc(p?.zh)}" fill="none">${Object.hasOwn(SC,p?.bg)?`<g transform="translate(0 ${up})">${/^(shop|hospital)$/.test(p.bg)?SC[p.bg].replace(FL,'')+(h>300?FL.replace('279H','379H').replace('8 279','8 379'):FL):SC[p.bg]}</g>`:''}<g fill="#1c1a17">${(Array.isArray(p?.items)?p.items:[]).slice(0,24).map(el).join('')}</g></svg>`};
 const dh=d=>d.h===400?400:300;
 /* ---------- language ---------- */
 const dl=()=>'id';
@@ -2029,46 +2048,19 @@ let t2c=null;try{t2c=OpenCC.Converter({from:'tw',to:'cn'});pinyinPro.customPinyi
 const pys=z=>t2c?pinyinPro.pinyin(t2c(String(z||'').replace(/\d+/g,n=>/^0\d/.test(n)?[...n].map(c=>DG[c]).join(''):cnum(n))),{type:'all'}).map(o=>o.isZh?pinyinPro.convert(o.pinyin.replace(/ü/g,'v'),{format:'toneNone'}).replace(/ü/g,'v'):o.origin):[];
 const memo={},read=z=>memo[z]??=(()=>{const P={'，':',','。':'.','？':'?','！':'!','、':',','：':':','；':';','「':'','」':'','／':' /','…':'…'};let o='';for(const y of pys(z))o+=/^[a-z]+$/.test(y)?(o&&!/[ (]$/.test(o)?' ':'')+syl(y):P[y]??y;return o.replace(/([,.?!:;])(?=\S)/g,'$1 ').trim().replace(/^\S/,c=>c.toUpperCase())})();
 /* ---------- examples ---------- */
-const EX=[
-{id:'exa0',h:400,text:'雞蛋',lang:'id',tr:'Telur',panels:[{zh:'雞蛋',tr:'Telur',items:[{t:'pic',e:'🥚',x:200,y:205,s:230}]}],reply:{kind:'none',options:[]}},
-{id:'exa1',h:400,text:'阿公吃完午飯以後，請給他吃一顆藥。',lang:'id',tr:'Setelah Kakek selesai makan siang, tolong beri dia satu butir obat.',panels:[
- {zh:'阿公吃完午飯以後',tr:'Setelah Kakek selesai makan siang',bg:'room',items:[{t:'person',who:'old',x:105,face:'happy'},{t:'pic',e:'🥣',x:290,y:290,s:120,fade:true},{t:'mark',k:'yes',x:345,y:225,s:70},{t:'clock',x:285,y:105,s:120,h:12,m:30}]},
- {zh:'請給他吃一顆藥',tr:'Tolong beri dia satu butir obat',bg:'room',items:[{t:'person',who:'you',x:95,pose:'give',face:'smile',hold:'💊'},{t:'person',who:'old',x:310,flip:true,face:'smile'},{t:'num',v:'1',x:200,y:90,s:110}]}],
- reply:{kind:'none',options:[]}},
-{id:'exa2',h:400,text:'今天晚上我九點才會回家，你先吃飯，不用等我。',lang:'id',tr:'Malam ini saya baru pulang jam 9. Silakan makan dulu, tidak perlu menunggu saya.',panels:[
- {zh:'今天晚上我九點才會回家',tr:'Malam ini saya baru pulang jam 9',bg:'night',items:[{t:'person',who:'me',x:80,s:.85,pose:'walk',face:'smile'},{t:'arrow',from:[150,300],to:[205,300]},{t:'pic',e:'🏠',x:300,y:295,s:150},{t:'clock',x:300,y:115,s:120,h:21,m:0}]},
- {zh:'你先吃飯',tr:'Silakan Anda makan dulu',bg:'room',items:[{t:'person',who:'you',x:120,pose:'eat',face:'eating',hold:'🍚'},{t:'pic',e:'🍲',x:300,y:270,s:140}]},
- {zh:'不用等我',tr:'Tidak perlu menunggu saya',items:[{t:'person',who:'you',x:85,pose:'think',face:'smile'},{t:'bubble',k:'think',x:270,y:120,w:230,h:180,tail:[135,175]},{t:'pic',e:'⏳',x:270,y:120,s:120},{t:'mark',k:'no',x:270,y:120,s:140}]}],
- reply:{kind:'none',options:[]}},
-{id:'exa3',h:400,text:'你今天身體還好嗎？想不想休息一下？',lang:'id',tr:'Apakah Anda sehat hari ini? Mau istirahat sebentar?',panels:[
- {zh:'你今天身體還好嗎？',tr:'Apakah Anda sehat hari ini?',items:[{t:'person',who:'you',x:115,pose:'head',face:'sick'},{t:'pic',e:'🌡️',x:300,y:260,s:130},{t:'mark',k:'q',x:300,y:100,s:120}]},
- {zh:'想不想休息一下？',tr:'Mau istirahat sebentar?',bg:'room',items:[{t:'person',who:'you',x:175,s:.8,pose:'sleep',face:'sleepy'},{t:'mark',k:'q',x:310,y:110,s:130}]}],
- reply:{kind:'choice',options:[{zh:'我很好',tr:'Saya sehat',items:[{t:'person',who:'you',x:130,face:'happy'},{t:'mark',k:'yes',x:300,y:200,s:130}]},{zh:'我想休息',tr:'Saya mau istirahat',items:[{t:'person',who:'you',x:200,s:.9,pose:'sleep',face:'sleepy'}]},{zh:'我不舒服',tr:'Saya kurang sehat',items:[{t:'person',who:'you',x:200,pose:'head',face:'sick'}]}]}}
-];
-const EXI=[
-{id:'exb0',h:400,src:'Telur',text:'雞蛋',lang:'id',tr:'Telur',panels:[{zh:'雞蛋',tr:'Telur',items:[{t:'pic',e:'🥚',x:200,y:205,s:230}]}],reply:{kind:'none',options:[]}},
-{id:'exb1',h:400,src:'Perut saya sakit. Bolehkah saya pergi ke dokter?',text:'我肚子痛，可以去看醫生嗎？',lang:'id',tr:'Perut saya sakit. Bolehkah saya pergi ke dokter?',panels:[
- {zh:'我肚子痛',tr:'Perut saya sakit',items:[{t:'person',who:'me',x:200,s:1.1,pose:'belly',face:'pain',hurt:'belly'}]},
- {zh:'可以去看醫生嗎？',tr:'Bolehkah saya pergi ke dokter?',items:[{t:'person',who:'me',x:80,s:.85,pose:'walk',face:'sick'},{t:'arrow',from:[155,270],to:[215,270]},{t:'person',who:'doctor',x:305,s:.95},{t:'mark',k:'q',x:185,y:100,s:120}]}],
- reply:{kind:'choice',options:[{zh:'可以',tr:'Boleh',items:[{t:'mark',k:'yes',x:200,y:200,s:210}]},{zh:'不行',tr:'Tidak bisa',items:[{t:'mark',k:'no',x:200,y:200,s:190}]}]}},
-{id:'exb2',h:400,src:'Telur sudah habis. Berapa butir yang perlu saya beli?',text:'雞蛋用完了，我要買幾顆？',lang:'id',tr:'Telur sudah habis. Berapa butir yang perlu saya beli?',panels:[
- {zh:'雞蛋用完了',tr:'Telur sudah habis',bg:'room',items:[{t:'person',who:'me',x:95,pose:'shrug',face:'sad'},{t:'pic',e:'🥚',x:290,y:240,s:150,fade:true},{t:'mark',k:'no',x:290,y:240,s:160}]},
- {zh:'我要買幾顆？',tr:'Berapa butir yang perlu saya beli?',items:[{t:'pic',e:'🥚',n:3,x:200,y:270,s:105},{t:'mark',k:'q',x:200,y:110,s:150}]}],
- reply:{kind:'number',options:[{zh:'不用買',tr:'Tidak perlu beli',items:[{t:'pic',e:'🥚',x:200,y:200,s:190},{t:'mark',k:'no',x:200,y:200,s:210}]}]}},
-{id:'exb3',h:400,src:'Besok saya ingin libur untuk bertemu teman. Apakah boleh?',text:'明天我想休假，去跟朋友見面，可以嗎？',lang:'id',tr:'Besok saya ingin libur untuk bertemu teman. Apakah boleh?',panels:[
- {zh:'明天我想休假',tr:'Besok saya ingin libur',items:[{t:'person',who:'me',x:85,s:.9,face:'smile'},{t:'days',x:275,y:230,w:200,from:0,to:1,hi:[1]},{t:'arrow',from:[230,150],to:[315,150],curve:34}]},
- {zh:'去跟朋友見面',tr:'untuk bertemu teman',bg:'nature',items:[{t:'person',who:'me',x:115,pose:'wave',face:'happy'},{t:'person',who:'woman',x:295,flip:true,pose:'wave',face:'happy'}]},
- {zh:'可以嗎？',tr:'Apakah boleh?',items:[{t:'person',who:'me',x:85,pose:'please',face:'smile'},{t:'person',who:'you',x:315,flip:true},{t:'mark',k:'q',x:200,y:120,s:140}]}],
- reply:{kind:'choice',options:[{zh:'可以',tr:'Boleh',items:[{t:'mark',k:'yes',x:200,y:200,s:210}]},{zh:'不行',tr:'Tidak bisa',items:[{t:'mark',k:'no',x:200,y:200,s:190}]}]}}
-];
+// drawn by the same rules as everything else, so an example looks exactly like the real thing
+const ex=(d,p)=>(t,i)=>{const o=OFF[d](t);return{id:p+i,lang:'id',h:400,eng:1,v:2,...(d==='id'?{src:t}:{}),text:o.text,tr:o.tr,panels:o.panels,reply:o.reply}};
+const EX=['雞蛋','請給阿公吃藥','明天早上八點去醫院','你要喝水嗎？'].map(ex('zh','exa')),EXI=['Telur','Perut saya sakit','Susu habis','Boleh saya telepon keluarga?'].map(ex('id','exb'));
 /* ---------- state, storage ---------- */
 const NS='picture-cards:',ls={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(NS+k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem(NS+k,JSON.stringify(v))}catch{}}};
 
 const touch=matchMedia('(pointer:coarse)').matches;
 // dir: which language is typed or spoken. 'zh' = Chinese in, captions for a foreigner; 'id' = Indonesian in, Chinese out
 let dir=ls.get('dir','zh')==='id'?'id':'zh';const K=k=>dir==='id'?k+'i':k,mine=d=>!!d.src===(dir==='id'),said=d=>d.src||d.text,exs=()=>dir==='id'?EXI:EX;
-const pickCur=()=>{const c=ls.get(K('cur'),null);cur=c?.panels?.length&&!/^ex/.test(c.id)&&mine(c)?c:exs().find(e=>e.id===c?.id)||exs()[0];cur.lang||='en'};
-let saved=ls.get('cards',[]),cur=null,coll=null;
+const pickCur=()=>{const c=upd(ls.get(K('cur'),null));cur=c?.panels?.length&&!/^ex/.test(c.id)&&mine(c)?c:exs().find(e=>e.id===c?.id)||exs()[0];cur.lang||='en'};
+// cards made before each picture had its word are drawn again from their own sentence
+const upd=d=>{if(!d?.eng||d.v===2)return d;const o=OFF[d.src?'id':'zh'](d.src||d.text);return{...d,v:2,text:o.text,tr:o.tr,panels:o.panels,reply:o.reply}};
+let saved=ls.get('cards',[]).map(upd),cur=null,coll=null;
 const all=()=>[...saved].sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||b.at-a.at);
 const put=d=>{saved=[d,...saved.filter(x=>x.id!==d.id)].slice(0,200);ls.set('cards',saved);if(cur?.id===d.id)ls.set(K('cur'),d);hist();coll?.doc(d.id).set({json:JSON.stringify({...d,sync:undefined}),at:d.at}).then(()=>{const q=saved.find(x=>x.id===d.id);if(q){q.sync=1;ls.set('cards',saved)}}).catch(()=>{})};
 const ID={"我跟印尼阿姨的比手畫腳卡片": "Kartu gambar: saya dan majikan", "附上印尼文意思": "Tampilkan terjemahan Mandarin", "想跟阿姨說什麼？": "Mau bilang apa ke majikan?", "更多": "Lainnya", "想說的話": "Kalimat yang ingin dikatakan", "用說的": "Bicara", "說完了": "Selesai", "畫成圖片": "Buat gambar", "拿給阿姨看": "Tunjukkan ke majikan", "存下來的卡片": "Kartu tersimpan", "給阿姨看的圖片": "Gambar untuk ditunjukkan", "唸中文": "Dengarkan bahasa Mandarin", "關閉": "Tutup", "上一張": "Sebelumnya", "下一張": "Berikutnya", "範例：": "Contoh: ", "釘選": "Sematkan", "刪除": "Hapus", "確定刪除？": "Hapus?", "先打一句話。": "Tulis satu kalimat dulu, atau tekan “Bicara”.", "先打一句話。": "Tulis satu kalimat dulu.", "正在聽，請說話…": "Mendengarkan, silakan bicara…", "還沒聽到聲音。請靠近一點說，或檢查麥克風有沒有打開。": "Belum terdengar suara. Bicara lebih dekat, atau periksa apakah mikrofon menyala.", "正在打開麥克風。如果跳出詢問，請按允許。": "Membuka mikrofon. Kalau muncul pertanyaan, pilih Izinkan.", "這裡不能直接收音。": "Di sini mikrofon tidak bisa dipakai langsung.", "正在聽，說完按「說完了」。": "Mendengarkan. Tekan “Selesai” kalau sudah.", "沒有聽到聲音，請再按一次「用說的」。": "Tidak ada suara. Tekan “Bicara” sekali lagi.", "語音辨識連不上網路，請再按一次「用說的」。": "Pengenal suara tidak terhubung ke internet. Tekan “Bicara” sekali lagi.", "如果剛才按了允許，請再按一次「用說的」開始說。": "Kalau tadi sudah memilih Izinkan, tekan “Bicara” lagi untuk mulai.", "沒有圖": "belum ada gambar", "全部的詞": "Semua kata", "句子太長，分成幾次輸入。": "Kalimat terlalu panjang. Tulis sedikit demi sedikit.", "食物": "Makanan", "廚房": "Dapur", "打掃洗衣": "Bersih-bersih dan cucian", "家裡": "Di rumah", "手機證件錢": "HP, dokumen, uang", "健康照顧": "Kesehatan", "地方交通": "Tempat dan kendaraan", "身體": "Badan", "天氣": "Cuaca", "人": "Orang", "動作": "Kegiatan", "狀態": "Keadaan", "時間": "Waktu", "說法": "Ucapan", "問": "Bertanya"};
@@ -2080,7 +2072,9 @@ let mean=false;
 const word=o=>read(o?.zh||o?.text);
 const capt=o=>{const more=cur.src?o?.zh||o?.text:o?.tr;return `${esc(word(o))}${mean&&more?`<small lang="${cur.src?'zh-Hant':'id'}">${esc(more)}</small>`:''}`};
 const render=()=>{$('say').textContent=said(cur);same();$('tr').innerHTML=capt(cur);$('tr').lang='id';
- $('cards').innerHTML=cur.panels.map((p,i)=>`<li class="card"><button class="pic" type="button" data-i="${i}" aria-label="${dir==='id'?`Perbesar gambar ${i+1}: ${esc(p.tr)}`:`放大第 ${i+1} 張：${esc(p.zh)}`}">${draw(p,dh(cur),dl(cur))}</button><span class="n">${i+1}</span><p lang="id">${capt(p)}</p></li>`).join('');
+ // two small cards share a line; a small one left alone, or one with many pictures, takes the whole line
+ const wide=[];for(let i=0,l=cur.panels;i<l.length;i++){if(l[i].wide||!l[i+1]||l[i+1].wide)wide[i]=1;else i++}
+ $('cards').innerHTML=cur.panels.map((p,i)=>`<li class="card${wide[i]?' wide':''}"><button class="pic" type="button" data-i="${i}" aria-label="${dir==='id'?`Perbesar gambar ${i+1}: ${esc(p.tr)}`:`放大第 ${i+1} 張：${esc(p.zh)}`}">${draw(p,dh(cur),dl(cur),1)}</button><span class="n">${i+1}</span><p lang="id">${capt(p)}</p></li>`).join('');
  $('open').disabled=!cur.panels.length;$('open').textContent=T('拿給阿姨看');$('go').textContent=T('畫成圖片');document.body.classList.toggle('one',cur.panels.length===1);$('ear').hidden=!cur.text||!canTalk()};
 const hist=()=>{const l=[...all().filter(mine),...exs().map(e=>({...e,ex:1}))];$('hist').innerHTML=l.map(d=>`<li><button class="open" type="button" data-o="${esc(d.id)}"><span>${draw(d.panels.at(-1),dh(d),dl(d))}</span><span>${d.ex?T('範例：'):''}${esc(said(d))}${d.src?`<small>${esc(read(d.text))}</small>`:''}</span></button>${d.ex?'':`<button type="button" data-p="${esc(d.id)}" aria-pressed="${!!d.pin}" aria-label="${T('釘選')}">${d.pin?'★':'☆'}</button><button type="button" data-d="${esc(d.id)}" aria-label="${T('刪除')}">✕</button>`}</li>`).join('')};
 $('hist').onclick=e=>{const b=e.target.closest('button');if(!b)return;const {o,p,d}=b.dataset;
@@ -2092,14 +2086,10 @@ const words=()=>{const id=dir==='id',G=new Map;for(const e of OFF.LIST)G.has(e.c
  for(const d of $('words').children)d.ontoggle=()=>{const b=d.lastElementChild;if(!d.open||b.firstChild)return;b.innerHTML=G.get(b.dataset.c).map(e=>`<button type="button" data-w="${esc(id?e.id[0]:e.zh[0])}">${esc(id?e.id[0]:e.zh[0])}</button>`).join('')}};
 $('words').onclick=e=>{const w=e.target.closest('button')?.dataset.w;if(!w)return;$('menu').close();$('text').value=w;run(w);draft()};
 /* ---------- make cards: everything happens on this device ---------- */
-const flat=t=>[...String(t??'').matchAll(/\d+|\p{L}/gu)].map(m=>/^\d/.test(m[0])?cnum(m[0]):m[0].toLowerCase()).join('');
-// a sentence that was already drawn by hand, in either mode, keeps those pictures
-const drawn=t=>{const w=flat(t),k=dir==='id'?'tr':'text';return w&&[...saved,...EX,...EXI].find(d=>!d.eng&&d.h===400&&d.lang==='id'&&(mine(d)&&flat(said(d))===w||!mine(d)&&flat(d[k])===w)&&d.panels.map(p=>flat(p.zh)).join('')===flat(d.text))};
 const lack=c=>{const m=(c.miss||[]).filter(Boolean);return m.length?(dir==='id'?'Belum ada gambar: ':'沒有圖：')+[...new Set(m)].join('、'):''};
-function run(text){const h=drawn(text);if(h&&mine(h)){cur=h;ls.set(K('cur'),cur);render();return say('')}
- const o=h?{text:h.text,tr:h.tr,panels:h.panels,reply:h.reply}:OFF[dir](text);if(!o.panels.length)return say('先打一句話。');
+function run(text){const o=OFF[dir](text);if(!o.panels.length)return say('先打一句話。');
  const was=saved.find(d=>d.eng&&mine(d)&&said(d)===text);
- cur={id:was?.id||'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),...(dir==='id'?{src:text}:{}),lang:'id',h:400,eng:1,pin:was?.pin,at:Date.now(),text:o.text,tr:o.tr,panels:o.panels,reply:o.reply,...(o.miss?.length?{miss:o.miss}:{})};
+ cur={id:was?.id||'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),...(dir==='id'?{src:text}:{}),lang:'id',h:400,eng:1,v:2,pin:was?.pin,at:Date.now(),text:o.text,tr:o.tr,panels:o.panels,reply:o.reply,...(o.miss?.length?{miss:o.miss}:{})};
  put(cur);render();say(o.more?'句子太長，分成幾次輸入。':lack(cur));scrollTo({top:0})}
 const opts=d=>(Array.isArray(d.reply?.options)?d.reply.options:[]).slice(0,4);
 const seg=()=>{$('mean').setAttribute('aria-pressed',mean)};
