@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- 內含 pinyin-pro (MIT, github.com/zh-lx/pinyin-pro) 與 opencc-js (MIT, github.com/nk2028/opencc-js；字典 OpenCC, Apache-2.0) -->
-<html lang="zh-Hant" data-mic="1"><head><meta charset="utf-8">
+<html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <title>我跟印尼阿姨的比手畫腳卡片</title>
 <meta name="description" content="雇主和印尼看護、幫傭溝通用的圖卡。打中文或印尼文，馬上變成圖片和中文讀音。免費，不用帳號。">
@@ -42,13 +42,10 @@ small{display:block;font-size:max(14px,.75em);line-height:1.4;opacity:.75}
 textarea{display:block;width:100%;border:1px solid var(--line);border-radius:16px;background:var(--field);padding:12px 16px;font-size:19px;line-height:1.4;resize:none;outline:0;min-height:52px;max-height:30vh;field-sizing:content}
 textarea:focus{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 ::placeholder{color:var(--soft);opacity:1}
-.row{display:grid;grid-template-columns:2fr 3fr;gap:8px;margin-top:8px}
+.row{display:grid;margin-top:8px}
 .row button{min-height:56px;font-size:18px;font-weight:700;padding:6px 8px;white-space:nowrap}
 button.go{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
-#mic svg{width:22px;height:22px;vertical-align:-5px;margin-right:6px}
-#mic.on{background:var(--ink);border-color:var(--ink);color:var(--bg);animation:p 1.4s ease-in-out infinite}
-@keyframes p{50%{box-shadow:0 0 0 5px var(--line)}}
-#msg,#tip{margin:0 auto 8px;padding:0 4px;font-size:16px;line-height:1.45}#msg:empty{display:none}#msg{font-weight:700}
+#msg{margin:0 auto 8px;padding:0 4px;font-size:16px;line-height:1.45}#msg:empty{display:none}#msg{font-weight:700}
 body.one .say[hidden]~.tr,body.one .say[hidden]+.tr,body.one #ear,body.one .head:has(.say[hidden]){display:none}.card:only-child{grid-column:1/-1;width:min(420px,100%);margin:auto}.card:only-child svg{max-height:46vh}.card:only-child .n{display:none}.card:only-child p{font-size:27px}
 /* while the keyboard is up the input moves to the top, so the keyboard cannot cover it */
 body.typing header,body.typing main,body.typing #dir{display:none}
@@ -57,7 +54,6 @@ body.typing #dock{position:static;border:0;padding-top:max(12px,env(safe-area-in
 #menu::backdrop{background:#0008}
 .mh{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:var(--bg);padding:12px 0 8px;z-index:1}.mh button{border:0;background:none;width:48px;padding:0}
 .set{display:grid;gap:8px}.set button{text-align:left;min-height:54px}#ht{margin:28px 0 12px}
-[data-mic="0"] #mic,[data-mic="1"] #kbd{display:none}[data-mic="0"] .row{grid-template-columns:1fr}
 #mean[aria-pressed=true]{background:var(--btn);color:var(--btnt);border-color:var(--btn);font-weight:700}#mean[aria-pressed=true]::after{content:"✓";float:right}
 #hist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 #hist li{display:flex;background:var(--field);border-radius:16px;align-items:center;padding:4px}
@@ -88,22 +84,20 @@ body.typing #dock{position:static;border:0;padding-top:max(12px,env(safe-area-in
 .solo #dots,.solo #prev,.solo #next{visibility:hidden}
 @media(max-width:600px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:700px){#menu{margin:auto;border-radius:24px}}
-@media(orientation:landscape) and (max-height:520px){#dir{margin:0}#dock{display:grid;grid-template-columns:230px 1fr 280px;gap:8px;align-items:end}#dock>*{margin:0;max-width:none;width:100%}#msg,#tip{grid-column:1/-1}#dir{grid-template-columns:auto 1fr}#dir button{min-height:46px}.row button{min-height:52px;font-size:16px}body.typing #dock{grid-template-columns:1fr 280px}
+@media(orientation:landscape) and (max-height:520px){#dir{margin:0}#dock{display:grid;grid-template-columns:230px 1fr 280px;gap:8px;align-items:end}#dock>*{margin:0;max-width:none;width:100%}#msg{grid-column:1/-1}#dir{grid-template-columns:auto 1fr}#dir button{min-height:46px}.row button{min-height:52px;font-size:16px}body.typing #dock{grid-template-columns:1fr 280px}
 #show{grid-template-rows:minmax(0,1fr)}.top,.bot{position:absolute;pointer-events:none;z-index:1}.top{top:0;right:0}.bot{inset:auto 0 0}.top button,.nav button{pointer-events:auto}#dots{display:none}.nav{width:100%;grid-template-columns:64px 1fr 64px 64px;padding:8px 12px}.nav button{min-height:56px}#hear{grid-column:3}#next{grid-column:4}.sl{flex-direction:row;gap:16px;padding:0 90px}.sl svg{flex:none;width:auto;height:100%;max-height:100%}.sl p{flex:0 1 240px;margin:0 0 40px;font-size:22px}.ans{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.ans button{display:block}.ans button svg{width:100%;height:auto;max-height:40vh}.ans button p{margin:0;font-size:17px}}
-@media(prefers-reduced-motion:reduce){#mic.on{animation:none}}
 </style></head><body>
 <header><h1>我跟印尼阿姨的比手畫腳卡片</h1><button id="more" type="button" aria-haspopup="dialog" aria-label="更多"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6.500h16M4 12h16M4 17.500h16"/></svg></button></header>
 <main><section><div class="head"><div><p class="say" id="say"></p><p class="tr" id="tr"></p></div><button type="button" id="ear" hidden><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9zM16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/></svg></button></div>
 <ol id="cards"></ol></section></main>
 <div id="dock">
-<p id="tip" hidden></p>
 <p id="msg" role="status"></p>
 <div id="dir" role="group" aria-label="誰在說 / Siapa yang bicara"><button type="button" data-l="zh" lang="zh-Hant">雇主</button><button type="button" data-l="id">印尼人 Indonesia</button></div>
 <textarea id="text" rows="1" maxlength="400" aria-label="想說的話" placeholder="想跟阿姨說什麼？"></textarea>
-<div class="row"><button id="mic" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M4.5 11.5a7.5 7.5 0 0 0 15 0M12 19v3"/></svg><span>用說的</span></button><button id="go" class="go" type="button">畫成圖片</button><button id="open" class="go" type="button">拿給阿姨看</button></div>
+<div class="row"><button id="go" class="go" type="button">畫成圖片</button><button id="open" class="go" type="button">拿給阿姨看</button></div>
 </div>
 <dialog id="menu" aria-label="更多"><div class="mh"><h2 id="mt">更多</h2><button id="mx" type="button" aria-label="關閉">✕</button></div>
-<div class="set"><button type="button" id="kbd">用說的</button><button type="button" id="mean" aria-pressed="false">附上印尼文意思</button></div>
+<div class="set"><button type="button" id="mean" aria-pressed="false">附上印尼文意思</button></div>
 <h2 id="ht">存下來的卡片</h2>
 <ul id="hist"></ul>
 <h2 id="wt">全部的詞</h2><div id="words"></div></dialog>
@@ -2063,7 +2057,7 @@ const upd=d=>{if(!d?.eng||d.v===2)return d;const o=OFF[d.src?'id':'zh'](d.src||d
 let saved=ls.get('cards',[]).map(upd),cur=null,coll=null;
 const all=()=>[...saved].sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||b.at-a.at);
 const put=d=>{saved=[d,...saved.filter(x=>x.id!==d.id)].slice(0,200);ls.set('cards',saved);if(cur?.id===d.id)ls.set(K('cur'),d);hist();coll?.doc(d.id).set({json:JSON.stringify({...d,sync:undefined}),at:d.at}).then(()=>{const q=saved.find(x=>x.id===d.id);if(q){q.sync=1;ls.set('cards',saved)}}).catch(()=>{})};
-const ID={"我跟印尼阿姨的比手畫腳卡片": "Kartu gambar: saya dan majikan", "附上印尼文意思": "Tampilkan terjemahan Mandarin", "想跟阿姨說什麼？": "Mau bilang apa ke majikan?", "更多": "Lainnya", "想說的話": "Kalimat yang ingin dikatakan", "用說的": "Bicara", "說完了": "Selesai", "畫成圖片": "Buat gambar", "拿給阿姨看": "Tunjukkan ke majikan", "存下來的卡片": "Kartu tersimpan", "給阿姨看的圖片": "Gambar untuk ditunjukkan", "唸中文": "Dengarkan bahasa Mandarin", "關閉": "Tutup", "上一張": "Sebelumnya", "下一張": "Berikutnya", "範例：": "Contoh: ", "釘選": "Sematkan", "刪除": "Hapus", "確定刪除？": "Hapus?", "先打一句話。": "Tulis satu kalimat dulu, atau tekan “Bicara”.", "先打一句話。": "Tulis satu kalimat dulu.", "正在聽，請說話…": "Mendengarkan, silakan bicara…", "還沒聽到聲音。請靠近一點說，或檢查麥克風有沒有打開。": "Belum terdengar suara. Bicara lebih dekat, atau periksa apakah mikrofon menyala.", "正在打開麥克風。如果跳出詢問，請按允許。": "Membuka mikrofon. Kalau muncul pertanyaan, pilih Izinkan.", "這裡不能直接收音。": "Di sini mikrofon tidak bisa dipakai langsung.", "正在聽，說完按「說完了」。": "Mendengarkan. Tekan “Selesai” kalau sudah.", "沒有聽到聲音，請再按一次「用說的」。": "Tidak ada suara. Tekan “Bicara” sekali lagi.", "語音辨識連不上網路，請再按一次「用說的」。": "Pengenal suara tidak terhubung ke internet. Tekan “Bicara” sekali lagi.", "如果剛才按了允許，請再按一次「用說的」開始說。": "Kalau tadi sudah memilih Izinkan, tekan “Bicara” lagi untuk mulai.", "沒有圖": "belum ada gambar", "全部的詞": "Semua kata", "句子太長，分成幾次輸入。": "Kalimat terlalu panjang. Tulis sedikit demi sedikit.", "食物": "Makanan", "廚房": "Dapur", "打掃洗衣": "Bersih-bersih dan cucian", "家裡": "Di rumah", "手機證件錢": "HP, dokumen, uang", "健康照顧": "Kesehatan", "地方交通": "Tempat dan kendaraan", "身體": "Badan", "天氣": "Cuaca", "人": "Orang", "動作": "Kegiatan", "狀態": "Keadaan", "時間": "Waktu", "說法": "Ucapan", "問": "Bertanya"};
+const ID={"我跟印尼阿姨的比手畫腳卡片": "Kartu gambar: saya dan majikan", "附上印尼文意思": "Tampilkan terjemahan Mandarin", "想跟阿姨說什麼？": "Mau bilang apa ke majikan?", "更多": "Lainnya", "想說的話": "Kalimat yang ingin dikatakan", "畫成圖片": "Buat gambar", "拿給阿姨看": "Tunjukkan ke majikan", "存下來的卡片": "Kartu tersimpan", "給阿姨看的圖片": "Gambar untuk ditunjukkan", "唸中文": "Dengarkan bahasa Mandarin", "關閉": "Tutup", "上一張": "Sebelumnya", "下一張": "Berikutnya", "範例：": "Contoh: ", "釘選": "Sematkan", "刪除": "Hapus", "確定刪除？": "Hapus?", "先打一句話。": "Tulis satu kalimat dulu.", "沒有圖": "belum ada gambar", "全部的詞": "Semua kata", "句子太長，分成幾次輸入。": "Kalimat terlalu panjang. Tulis sedikit demi sedikit.", "食物": "Makanan", "廚房": "Dapur", "打掃洗衣": "Bersih-bersih dan cucian", "家裡": "Di rumah", "手機證件錢": "HP, dokumen, uang", "健康照顧": "Kesehatan", "地方交通": "Tempat dan kendaraan", "身體": "Badan", "天氣": "Cuaca", "人": "Orang", "動作": "Kegiatan", "狀態": "Keadaan", "時間": "Waktu", "說法": "Ucapan", "問": "Bertanya"};
 const T=z=>dir==='id'?ID[z]||z:z,say=t=>$('msg').textContent=T(t||'');
 /* ---------- render ---------- */
 // both modes caption with the Chinese pronunciation; mean adds the Indonesian meaning (employer) or the Chinese translation (Indonesian), off at first
@@ -2094,7 +2088,7 @@ function run(text){const o=OFF[dir](text);if(!o.panels.length)return say('先打
 const opts=d=>(Array.isArray(d.reply?.options)?d.reply.options:[]).slice(0,4);
 const seg=()=>{$('mean').setAttribute('aria-pressed',mean)};
 $('mean').onclick=()=>{$('menu').close();mean=!mean;ls.set(MK(),mean);seg();render()};
-$('go').onclick=()=>{if(rec){const q=rec;rec=null;q.abort?.();hush();micOn(false)}const t=$('text').value.trim();if(!t){$('text').focus();return say('先打一句話。')}$('text').blur();run(t)};
+$('go').onclick=()=>{const t=$('text').value.trim();if(!t){$('text').focus();return say('先打一句話。')}$('text').blur();run(t)};
 $('cards').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.i)show(+b.dataset.i)};
 /* ---------- show mode ---------- */
 let at=0,total=0,picked='';
@@ -2116,49 +2110,24 @@ $('open').onclick=()=>show(0);$('more').onclick=()=>{hist();$('menu').showModal(
 $('close').onclick=hide;$('prev').onclick=()=>goto(at-1);$('next').onclick=()=>goto(at+1);
 addEventListener('resize',()=>{if(!$('show').hidden)goto(at,'instant')});
 addEventListener('keydown',e=>{if($('show').hidden||e.target.id==='amt')return;if(e.key==='Escape')hide();if(e.key==='ArrowRight')goto(at+1);if(e.key==='ArrowLeft')goto(at-1)});
-/* ---------- voice ---------- */
+/* ---------- typing ---------- */
 let typing=false;
 const same=()=>{const t=$('text').value.trim(),go=(typing||!!t&&t!==said(cur));$('say').hidden=t===said(cur);$('go').hidden=!go;$('open').hidden=go};const draft=()=>{ls.set(K('draft'),$('text').value);same()};$('text').oninput=draft;
 
-const micOn=(on,t)=>{$('mic').classList.toggle('on',on);$('mic').lastElementChild.textContent=T(t||(on?'說完了':'用說的'))};
-// Voice has two routes, both free: the browser's own recogniser, or the keyboard's microphone, which the tip explains.
-const UA=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(UA)||/Mac/.test(UA)&&navigator.maxTouchPoints>1,INAPP=/Electron|Claude\/|; wv\)/.test(UA)||IOS&&!/Safari\//.test(UA);
-const HOW=IOS?'按鍵盤右下角的麥克風，說完按「畫成圖片」。<small>沒有麥克風：設定 > 一般 > 鍵盤 > 啟用聽寫</small>':/Android/.test(UA)?'按鍵盤上的麥克風，說完按「畫成圖片」。<small>沒有麥克風：到鍵盤設定打開語音輸入</small>':/Mac/.test(UA)?'按鍵盤的麥克風鍵（F5），說完按「畫成圖片」。<small>沒有反應：系統設定 > 鍵盤 > 聽寫，並加入中文</small>':/Windows/.test(UA)?'按 Windows 鍵和 H，說完按「畫成圖片」。':'用鍵盤的語音輸入，說完按「畫成圖片」。';
-const HOWI=IOS?'Ketuk mikrofon di kanan bawah papan ketik, lalu tekan “Buat gambar”.<small>Perlu papan ketik bahasa Indonesia: Pengaturan > Umum > Papan Ketik, nyalakan Dikte</small>':/Android/.test(UA)?'Ketuk mikrofon di papan ketik, lalu tekan “Buat gambar”.<small>Perlu papan ketik bahasa Indonesia dengan ketik suara</small>':/Mac/.test(UA)?'Tekan tombol mikrofon (F5), lalu tekan “Buat gambar”.<small>Perlu Dikte bahasa Indonesia: Pengaturan Sistem > Papan Ketik</small>':/Windows/.test(UA)?'Tekan tombol Windows dan H, lalu tekan “Buat gambar”.':'Pakai input suara di papan ketik, lalu tekan “Buat gambar”.';
-let rec=null,base='',srOk=document.documentElement.dataset.mic==='1'&&!INAPP&&!!(self.SpeechRecognition||self.webkitSpeechRecognition),quiet=0;
-// what still works is remembered for each input language, so one missing language does not switch off the other
-const V={zh:{s:1},id:{s:1}},useS=()=>srOk&&V[dir].s;
-const route=()=>{if(useS())$('tip').hidden=true};
-const add=t=>{$('text').value=($('text').value+t).trimStart();draft()};
-const fresh=()=>{if($('text').value.trim()===said(cur)){$('text').value='';draft()}};
-const hush=()=>clearTimeout(quiet),listen=()=>{say('正在聽，請說話…');hush();quiet=setTimeout(()=>say('還沒聽到聲音。請靠近一點說，或檢查麥克風有沒有打開。'),8000)};
-const noMic=m=>{hush();micOn(false);route();say(m);typeIt()},typeIt=()=>{fresh();$('tip').hidden=false;$('text').focus()};
-
-const viaBrowser=()=>{if(rec)return rec.stop();fresh();const SR=self.SpeechRecognition||self.webkitSpeechRecognition,r=new SR;rec=r;r.lang=dir==='id'?'id-ID':'zh-TW';r.interimResults=true;r.continuous=true;base=$('text').value;let bad='',got=0;
- // allowing the microphone reloads the page, so remember that we asked
- ls.set('micask',Date.now());say('正在打開麥克風。如果跳出詢問，請按允許。');
- r.onstart=()=>{ls.set('micask',0);if(rec!==r)return;micOn(true);listen()};r.onresult=e=>{if(rec!==r)return;got=1;hush();$('text').value=base+[...e.results].map(x=>x[0].transcript).join('');draft();say('正在聽，說完按「說完了」。')};
- r.onerror=e=>{bad=e.error};r.onend=()=>{if(rec!==r)return;rec=null;hush();micOn(false);if(got)return say('');
-  if(bad==='no-speech'||!bad||bad==='aborted')return say('沒有聽到聲音，請再按一次「用說的」。');if(bad==='network')return say('語音辨識連不上網路，請再按一次「用說的」。');
-  setTimeout(()=>{if(bad==='language-not-supported')V[r.lang==='id-ID'?'id':'zh'].s=0;else srOk=false;noMic('這裡不能直接收音。')},1500)};
- try{r.start()}catch{rec=null;srOk=false;noMic('這裡不能直接收音。')}};
-$('kbd').onclick=()=>{$('menu').close();say('');typeIt()};
-$('mic').onclick=()=>useS()?viaBrowser():(say(''),typeIt());
 /* ---------- direction ---------- */
 const skin=()=>{const id=dir==='id';document.documentElement.lang=id?'id':'zh-Hant';document.body.classList.toggle('rev',id);for(const b of $('dir').children)b.setAttribute('aria-pressed',b.dataset.l===dir);
- document.querySelector('h1').textContent=T('我跟印尼阿姨的比手畫腳卡片');$('mt').textContent=T('更多');$('kbd').textContent=T('用說的');$('ht').textContent=T('存下來的卡片');words();$('tip').hidden=true;$('tip').innerHTML=id?HOWI:HOW;
- $('text').placeholder=T('想跟阿姨說什麼？');$('text').lang=id?'id':'zh-Hant';mean=ls.get(MK(),false);seg();$('mean').textContent=T('附上印尼文意思');document.title=T('我跟印尼阿姨的比手畫腳卡片');micOn(false);
+ document.querySelector('h1').textContent=T('我跟印尼阿姨的比手畫腳卡片');$('mt').textContent=T('更多');$('ht').textContent=T('存下來的卡片');words();
+ $('text').placeholder=T('想跟阿姨說什麼？');$('text').lang=id?'id':'zh-Hant';mean=ls.get(MK(),false);seg();$('mean').textContent=T('附上印尼文意思');document.title=T('我跟印尼阿姨的比手畫腳卡片');
  for(const[i,z]of[['text','想說的話'],['show','給阿姨看的圖片'],['hear','唸中文'],['ear','唸中文'],['close','關閉'],['mx','關閉'],['more','更多'],['menu','更多'],['prev','上一張'],['next','下一張']])$(i).setAttribute('aria-label',T(z))};
-const load=()=>{pickCur();const w=ls.get(K('draft'),'');$('text').value=/^ex/.test(cur.id)&&(!w||w===said(cur))?'':w||said(cur);skin();render();hist();route()};
+const load=()=>{pickCur();const w=ls.get(K('draft'),'');$('text').value=/^ex/.test(cur.id)&&(!w||w===said(cur))?'':w||said(cur);skin();render();hist()};
 $('dir').onclick=e=>{const d=e.target.closest('button')?.dataset.l;if(!d||d===dir)return;
- hush();if(rec){const r=rec;rec=null;r.abort?.()}TTS?.cancel();dir=d;ls.set('dir',d);say('');load()};
+ TTS?.cancel();dir=d;ls.set('dir',d);say('');load()};
 /* ---------- start ---------- */
 
 
 load();
-if(Date.now()-ls.get('micask',0)<6e4&&srOk)say('如果剛才按了允許，請再按一次「用說的」開始說。');ls.set('micask',0);
 // pressing a button must not close the keyboard first, or the button would move away under the finger
 $('dock').onmousedown=e=>{if(e.target.closest('button'))e.preventDefault()};
-let was=0;for(const t of['focusin','focusout'])addEventListener(t,()=>setTimeout(()=>{const a=document.activeElement,on=a===$('text');if(on===typing)return;if(on)was=scrollY;typing=on;if(!on)$('tip').hidden=true;same();if(!touch)return;document.body.classList.toggle('typing',on);scrollTo(0,on?0:was)},60));
+let was=0;for(const t of['focusin','focusout'])addEventListener(t,()=>setTimeout(()=>{const a=document.activeElement,on=a===$('text');if(on===typing)return;if(on)was=scrollY;typing=on;same();if(!touch)return;document.body.classList.toggle('typing',on);scrollTo(0,on?0:was)},60));
 }
 </script></body></html>
